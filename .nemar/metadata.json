@@ -1,0 +1,70 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Junghan Shin": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/4p7952v4vc",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1002/hbm.26619",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000801",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000801",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "1.26 GB (79 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed-match-to-sample working memory task, acquired with a high-density frontal NIRSIT system. The dataset characterizes the spatiotemporal dissociation of neural activation across prefrontal cortex subregions, including an early increase in ventral activity after sample stimulus onset. This is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, containing continuous-wave amplitude data from 27 subject IDs and event markers.",
+  "methods_description": "Recordings were made with an OBELAB NIRSIT frontal-lobe fNIRS system using 780 and 850 nm wavelengths at about 8.14 Hz during a delayed-match-to-sample working memory task. Raw intensity tables were converted to SNIRF as CW amplitude channels without filtering or resampling, and event markers were converted to events files.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "delayed-match-to-sample"
+    },
+    {
+      "term": "NIRSIT"
+    }
+  ],
+  "source_hash": "67c07d2811d19c4a72a3624243375e9dbde8e794f8619f07f6084e0639ea5a15"
+}
