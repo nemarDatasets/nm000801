@@ -1,0 +1,9 @@
+{
+  "TaskName": "workingmemory",
+  "SamplingFrequency": 8.13802,
+  "NIRSChannelCount": 408,
+  "NIRSSourceOptodeCount": 204,
+  "NIRSDetectorOptodeCount": 204,
+  "RecordingDuration": 620.79,
+  "RecordingType": "continuous"
+}
