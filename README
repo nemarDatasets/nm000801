@@ -1,4 +1,4 @@
-# Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory
+# Wearable prefrontal fNIRS during working memory in adults (Shin et al. 2024)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -64,3 +64,11 @@ RESEARCH DETAILS We used a high-density frontal lobe fNIRS system (NIRSIT) to me
 - participant count: 27 IDs in the files vs 24 (repository metadata) vs 26 (paper).
 - nirsit_processed_0.01.mat and nirsit_processed_0.05.mat (processed data) are not converted.
 - no probe layout: source/detector indices are the channel numbers in column order (204 channels x 780/850 nm in the tested file 1-1.csv).
+
+## Source data, code and quality checks (version 1.0.2)
+
+- sourcedata/mendeley_4p7952v4vc/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK (raw (note): 100% of channels have non-positive samples, 1% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 7 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1002/hbm.26619

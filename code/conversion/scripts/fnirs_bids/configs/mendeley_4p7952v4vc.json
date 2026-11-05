@@ -1,0 +1,38 @@
+{
+ "reader": "table",
+ "include_regex": "(^|/)\\d+-\\d+\\.csv$",
+ "table": {
+  "kind": "csv",
+  "sep": ",",
+  "skiprows": 8,
+  "header_regex": "^Time,Marker,",
+  "header": true,
+  "time_col": "Time",
+  "time_scale": 1,
+  "columns": "^(780|850)$",
+  "kind_map": {
+   "raw:780": "^780$",
+   "raw:850": "^850$"
+  },
+  "marker_col": "Marker"
+ },
+ "subject_regex": "(?:^|/)(\\d+)-\\d+\\.csv$",
+ "run_regex": "(?:^|/)\\d+-(\\d+)\\.csv$",
+ "task": "workingmemory",
+ "subjects_expected": 27,
+ "subjects_evidence": "release files <a>-<b>.csv carry 27 distinct participant numbers a = 1..27 (78 files: 3 runs each except 8, 13, 23 with 2). Conflict to note: repository participants field says 24, paper 10.1002/hbm.26619 Methods says 'Participants were 26 healthy adults'; the file set itself has 27 IDs.",
+ "table_note": "OBELAB NIRSIT CSV export: an ID line, 5 blank lines, an SNR row (missing in 24-2, 25-2, 27-3), a CH<k> row, then the header 'Time,Marker,780,850,...' and one raw-intensity column per channel x wavelength (780/850 nm), Time in s (0.12288 s steps, census fs 8.138 Hz).",
+ "known_gaps": [
+  "signal unit not stated -> n/a; SNR row and channel row are not converted",
+  "file name <a>-<b>: a taken as participant, b as run (b = 1..3 per participant; its meaning is not stated, no README in the census record); 8-1 and 13-1 are about double length and have no -2 file; 23 has no -2 file",
+  "3 files (24-2, 25-2, 27-3) have no SNR row, so the header is one line earlier",
+  "first sample row is all zeros in some files (as exported)",
+  "participant count: 27 IDs in the files vs 24 (repository metadata) vs 26 (paper)",
+  "nirsit_processed_0.01.mat and nirsit_processed_0.05.mat (processed data) are not converted",
+  "no probe layout: source/detector indices are the channel numbers in column order (204 channels x 780/850 nm in the tested file 1-1.csv)"
+ ],
+ "known_issues": [
+  "Raw light intensity as released contains zero or negative samples in 78 of 78 runs (1574 of 31824 channel recordings (not counting the all-zero first sample row of some files, listed under Known gaps); 1.1% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples"
+ ],
+ "known_issues_evidence": "lane 9 U (5 Nov 2026): QC (R6/qc/units/mendeley_4p7952v4vc.json) raw NOTE, '>1% non-positive samples'; full scan of the converted SNIRF files (l9/U/scan_raw.py; SNIRF copied/converted without rescaling): 1243691 negative and 446000 zero samples of 158543496, 31682 channel recordings with any non-positive sample, 230 with more than half; no source document states a dark-offset subtraction or another scale, so no relabel"
+}

@@ -1,0 +1,3770 @@
+{
+  "id": "mendeley_4p7952v4vc",
+  "cid": "mendeley:4p7952v4vc",
+  "format": "table",
+  "formats_seen": {
+    "table": 78,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 78,
+  "recordings": [
+    {
+      "bids": "sub-01/nirs/sub-01_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5357,
+      "n_times_out": 5357,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5357,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 658.268,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-01/nirs/sub-01_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5642,
+      "n_times_out": 5642,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 229,
+      "events_out": 229,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5642,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 229,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 229,
+      "events_tsv": 229,
+      "events_max_onset_s": 679.15776,
+      "events_min_onset_s": 101.9904,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 693.289,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-01/nirs/sub-01_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4897,
+      "n_times_out": 4897,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 229,
+      "events_out": 229,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4897,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 229,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 229,
+      "events_tsv": 229,
+      "events_max_onset_s": 586.99776,
+      "events_min_onset_s": 25.43616,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 601.743,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5342,
+      "n_times_out": 5342,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 223,
+      "events_out": 223,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5342,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 223,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 223,
+      "events_tsv": 223,
+      "events_max_onset_s": 633.69216,
+      "events_min_onset_s": 25.43616,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 656.425,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4887,
+      "n_times_out": 4887,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 226,
+      "events_out": 226,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4887,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 226,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 226,
+      "events_tsv": 226,
+      "events_max_onset_s": 584.54016,
+      "events_min_onset_s": 14.25408,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 600.515,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4804,
+      "n_times_out": 4804,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 228,
+      "events_out": 228,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4804,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 228,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 228,
+      "events_tsv": 228,
+      "events_max_onset_s": 574.83264,
+      "events_min_onset_s": 12.53376,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 590.316,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5185,
+      "n_times_out": 5185,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 225,
+      "events_out": 225,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5185,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 225,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 225,
+      "events_tsv": 225,
+      "events_max_onset_s": 622.87872,
+      "events_min_onset_s": 18.55488,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 637.133,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4904,
+      "n_times_out": 4904,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 223,
+      "events_out": 223,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4904,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 223,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 223,
+      "events_tsv": 223,
+      "events_max_onset_s": 586.26048,
+      "events_min_onset_s": 12.41088,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 602.604,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4945,
+      "n_times_out": 4945,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 228,
+      "events_out": 228,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4945,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 228,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 228,
+      "events_tsv": 228,
+      "events_max_onset_s": 593.5104,
+      "events_min_onset_s": 11.0592,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 607.642,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4919,
+      "n_times_out": 4919,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 227,
+      "events_out": 227,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4919,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 227,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 227,
+      "events_tsv": 227,
+      "events_max_onset_s": 590.06976,
+      "events_min_onset_s": 25.06752,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 604.447,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4840,
+      "n_times_out": 4840,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 226,
+      "events_out": 226,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4840,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 226,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 226,
+      "events_tsv": 226,
+      "events_max_onset_s": 577.78176,
+      "events_min_onset_s": 12.53376,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 594.739,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4804,
+      "n_times_out": 4804,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 227,
+      "events_out": 227,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4804,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 227,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 227,
+      "events_tsv": 227,
+      "events_max_onset_s": 575.20128,
+      "events_min_onset_s": 12.288,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 590.316,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 9646,
+      "n_times_out": 9646,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 455,
+      "events_out": 455,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 9646,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 455,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 455,
+      "events_tsv": 455,
+      "events_max_onset_s": 1164.65664,
+      "events_min_onset_s": 26.78784,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 1185.3,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4765,
+      "n_times_out": 4765,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 229,
+      "events_out": 229,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4765,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 229,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 229,
+      "events_tsv": 229,
+      "events_max_onset_s": 569.5488,
+      "events_min_onset_s": 12.77952,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 585.523,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4969,
+      "n_times_out": 4969,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 222,
+      "events_out": 222,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4969,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 222,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 222,
+      "events_tsv": 222,
+      "events_max_onset_s": 593.26464,
+      "events_min_onset_s": 25.43616,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 610.591,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4738,
+      "n_times_out": 4738,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 226,
+      "events_out": 226,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4738,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 226,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 226,
+      "events_tsv": 226,
+      "events_max_onset_s": 572.6208,
+      "events_min_onset_s": 13.02528,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 582.205,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4732,
+      "n_times_out": 4732,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 224,
+      "events_out": 224,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4732,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 224,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 224,
+      "events_tsv": 224,
+      "events_max_onset_s": 568.9344,
+      "events_min_onset_s": 11.55072,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 581.468,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5021,
+      "n_times_out": 5021,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 225,
+      "events_out": 225,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5021,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 225,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 225,
+      "events_tsv": 225,
+      "events_max_onset_s": 593.14176,
+      "events_min_onset_s": 27.27936,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 616.98,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4896,
+      "n_times_out": 4896,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 230,
+      "events_out": 230,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4896,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 230,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 230,
+      "events_tsv": 230,
+      "events_max_onset_s": 580.73088,
+      "events_min_onset_s": 20.64384,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 601.62,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4863,
+      "n_times_out": 4863,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 226,
+      "events_out": 226,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4863,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 226,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 226,
+      "events_tsv": 226,
+      "events_max_onset_s": 579.50208,
+      "events_min_onset_s": 22.1184,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 597.565,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5162,
+      "n_times_out": 5162,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 227,
+      "events_out": 227,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5162,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 227,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 227,
+      "events_tsv": 227,
+      "events_max_onset_s": 609.73056,
+      "events_min_onset_s": 35.26656,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 634.307,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5047,
+      "n_times_out": 5047,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 228,
+      "events_out": 228,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5047,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 228,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 228,
+      "events_tsv": 228,
+      "events_max_onset_s": 595.10784,
+      "events_min_onset_s": 20.02944,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 620.175,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5052,
+      "n_times_out": 5052,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 229,
+      "events_out": 229,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5052,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 229,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 229,
+      "events_tsv": 229,
+      "events_max_onset_s": 593.75616,
+      "events_min_onset_s": 24.08448,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 620.79,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5021,
+      "n_times_out": 5021,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 221,
+      "events_out": 221,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5021,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 221,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 221,
+      "events_tsv": 221,
+      "events_max_onset_s": 592.40448,
+      "events_min_onset_s": 28.75392,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 616.98,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5068,
+      "n_times_out": 5068,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 226,
+      "events_out": 226,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5068,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 226,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 226,
+      "events_tsv": 226,
+      "events_max_onset_s": 588.96384,
+      "events_min_onset_s": 20.8896,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 622.756,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4938,
+      "n_times_out": 4938,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 224,
+      "events_out": 224,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4938,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 224,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 224,
+      "events_tsv": 224,
+      "events_max_onset_s": 590.56128,
+      "events_min_onset_s": 25.55904,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 606.781,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5051,
+      "n_times_out": 5051,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 225,
+      "events_out": 225,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5051,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 225,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 225,
+      "events_tsv": 225,
+      "events_max_onset_s": 599.90016,
+      "events_min_onset_s": 26.17344,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 620.667,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3754,
+      "n_times_out": 3754,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 173,
+      "events_out": 173,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3754,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 173,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 173,
+      "events_tsv": 173,
+      "events_max_onset_s": 458.9568,
+      "events_min_onset_s": 22.48704,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 461.292,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5540,
+      "n_times_out": 5540,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 223,
+      "events_out": 223,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5540,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 223,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 223,
+      "events_tsv": 223,
+      "events_max_onset_s": 662.9376,
+      "events_min_onset_s": 92.03712,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 680.755,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-19/nirs/sub-19_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5307,
+      "n_times_out": 5307,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 230,
+      "events_out": 230,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5307,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 230,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 230,
+      "events_tsv": 230,
+      "events_max_onset_s": 634.55232,
+      "events_min_onset_s": 38.95296,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 652.124,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-19/nirs/sub-19_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5029,
+      "n_times_out": 5029,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 229,
+      "events_out": 229,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5029,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 229,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 229,
+      "events_tsv": 229,
+      "events_max_onset_s": 598.79424,
+      "events_min_onset_s": 20.64384,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 617.964,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-19/nirs/sub-19_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3182,
+      "n_times_out": 3182,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 146,
+      "events_out": 146,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3182,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 146,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 146,
+      "events_tsv": 146,
+      "events_max_onset_s": 388.3008,
+      "events_min_onset_s": 24.20736,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 391.004,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5767,
+      "n_times_out": 5767,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 224,
+      "events_out": 224,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5767,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 224,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 224,
+      "events_tsv": 224,
+      "events_max_onset_s": 694.272,
+      "events_min_onset_s": 109.85472,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 708.649,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4856,
+      "n_times_out": 4856,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 227,
+      "events_out": 227,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4856,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 227,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 227,
+      "events_tsv": 227,
+      "events_max_onset_s": 581.59104,
+      "events_min_onset_s": 13.02528,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 596.705,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5012,
+      "n_times_out": 5012,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 226,
+      "events_out": 226,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5012,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 226,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 226,
+      "events_tsv": 226,
+      "events_max_onset_s": 591.54432,
+      "events_min_onset_s": 13.39392,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 615.875,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-20/nirs/sub-20_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5138,
+      "n_times_out": 5138,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 230,
+      "events_out": 230,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5138,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 230,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 230,
+      "events_tsv": 230,
+      "events_max_onset_s": 617.84064,
+      "events_min_onset_s": 43.6224,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 631.357,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-20/nirs/sub-20_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5018,
+      "n_times_out": 5018,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 230,
+      "events_out": 230,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5018,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 230,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 230,
+      "events_tsv": 230,
+      "events_max_onset_s": 593.87904,
+      "events_min_onset_s": 25.92768,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 616.612,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-20/nirs/sub-20_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4970,
+      "n_times_out": 4970,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 228,
+      "events_out": 228,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4970,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 228,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 228,
+      "events_tsv": 228,
+      "events_max_onset_s": 586.62912,
+      "events_min_onset_s": 19.90656,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 610.714,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-21/nirs/sub-21_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5034,
+      "n_times_out": 5034,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 223,
+      "events_out": 223,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5034,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 223,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 223,
+      "events_tsv": 223,
+      "events_max_onset_s": 601.00608,
+      "events_min_onset_s": 29.12256,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 618.578,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-21/nirs/sub-21_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4929,
+      "n_times_out": 4929,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 226,
+      "events_out": 226,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4929,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 226,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 226,
+      "events_tsv": 226,
+      "events_max_onset_s": 590.31552,
+      "events_min_onset_s": 12.77952,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 605.676,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-21/nirs/sub-21_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4823,
+      "n_times_out": 4823,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 224,
+      "events_out": 224,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4823,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 224,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 224,
+      "events_tsv": 224,
+      "events_max_onset_s": 578.02752,
+      "events_min_onset_s": 12.04224,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 592.65,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4440,
+      "n_times_out": 4440,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 201,
+      "events_out": 201,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4440,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 201,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 201,
+      "events_tsv": 201,
+      "events_max_onset_s": 545.46432,
+      "events_min_onset_s": 23.22432,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 545.587,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4961,
+      "n_times_out": 4961,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 230,
+      "events_out": 230,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4961,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 230,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 230,
+      "events_tsv": 230,
+      "events_max_onset_s": 593.63328,
+      "events_min_onset_s": 14.99136,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 609.608,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3979,
+      "n_times_out": 3979,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 187,
+      "events_out": 187,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3979,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 187,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 187,
+      "events_tsv": 187,
+      "events_max_onset_s": 488.07936,
+      "events_min_onset_s": 14.62272,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 488.94,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-23/nirs/sub-23_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6206,
+      "n_times_out": 6206,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 222,
+      "events_out": 222,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6206,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 222,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 222,
+      "events_tsv": 222,
+      "events_max_onset_s": 748.83072,
+      "events_min_onset_s": 175.7184,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 762.593,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-23/nirs/sub-23_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4889,
+      "n_times_out": 4889,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 223,
+      "events_out": 223,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4889,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 223,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 223,
+      "events_tsv": 223,
+      "events_max_onset_s": 583.31136,
+      "events_min_onset_s": 12.9024,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 600.76,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-24/nirs/sub-24_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4890,
+      "n_times_out": 4890,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 226,
+      "events_out": 226,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4890,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 226,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 226,
+      "events_tsv": 226,
+      "events_max_onset_s": 584.2944,
+      "events_min_onset_s": 20.15232,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 600.883,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-24/nirs/sub-24_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 2629,
+      "n_times_out": 2629,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2629,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 323.052,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-24/nirs/sub-24_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4805,
+      "n_times_out": 4805,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 228,
+      "events_out": 228,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4805,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 228,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 228,
+      "events_tsv": 228,
+      "events_max_onset_s": 574.09536,
+      "events_min_onset_s": 14.49984,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 590.438,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-25/nirs/sub-25_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5062,
+      "n_times_out": 5062,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 227,
+      "events_out": 227,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5062,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 227,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 227,
+      "events_tsv": 227,
+      "events_max_onset_s": 608.256,
+      "events_min_onset_s": 24.45312,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 622.019,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-25/nirs/sub-25_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 1885,
+      "n_times_out": 1885,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833333194,
+      "fs_out": 8.138020833333194,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 87,
+      "events_out": 87,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 1885,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 87,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 87,
+      "events_tsv": 87,
+      "events_max_onset_s": 230.76864,
+      "events_min_onset_s": 11.30496,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 231.629,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-25/nirs/sub-25_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5214,
+      "n_times_out": 5214,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 226,
+      "events_out": 226,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5214,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 226,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 226,
+      "events_tsv": 226,
+      "events_max_onset_s": 626.0736,
+      "events_min_onset_s": 58.73664,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 640.696,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-26/nirs/sub-26_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5564,
+      "n_times_out": 5564,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 229,
+      "events_out": 229,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5564,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 229,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 229,
+      "events_tsv": 229,
+      "events_max_onset_s": 667.2384,
+      "events_min_onset_s": 87.36768,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 683.704,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-26/nirs/sub-26_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4944,
+      "n_times_out": 4944,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 229,
+      "events_out": 229,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4944,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 229,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 229,
+      "events_tsv": 229,
+      "events_max_onset_s": 591.54432,
+      "events_min_onset_s": 10.81344,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 607.519,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-26/nirs/sub-26_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5036,
+      "n_times_out": 5036,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 227,
+      "events_out": 227,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5036,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 227,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 227,
+      "events_tsv": 227,
+      "events_max_onset_s": 606.4128,
+      "events_min_onset_s": 10.56768,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 618.824,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-27/nirs/sub-27_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5009,
+      "n_times_out": 5009,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 226,
+      "events_out": 226,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5009,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 226,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 226,
+      "events_tsv": 226,
+      "events_max_onset_s": 604.5696,
+      "events_min_onset_s": 15.36,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 615.506,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-27/nirs/sub-27_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4846,
+      "n_times_out": 4846,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 229,
+      "events_out": 229,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4846,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 229,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 229,
+      "events_tsv": 229,
+      "events_max_onset_s": 581.09952,
+      "events_min_onset_s": 9.58464,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 595.476,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-27/nirs/sub-27_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3099,
+      "n_times_out": 3099,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 145,
+      "events_out": 145,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3099,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 145,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 145,
+      "events_tsv": 145,
+      "events_max_onset_s": 380.55936,
+      "events_min_onset_s": 9.46176,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 380.805,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5221,
+      "n_times_out": 5221,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 230,
+      "events_out": 230,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5221,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 230,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 230,
+      "events_tsv": 230,
+      "events_max_onset_s": 628.65408,
+      "events_min_onset_s": 30.59712,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 641.556,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5507,
+      "n_times_out": 5507,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 231,
+      "events_out": 231,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5507,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 231,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 231,
+      "events_tsv": 231,
+      "events_max_onset_s": 658.0224,
+      "events_min_onset_s": 13.63968,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 676.7,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5077,
+      "n_times_out": 5077,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 229,
+      "events_out": 229,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5077,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 229,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 229,
+      "events_tsv": 229,
+      "events_max_onset_s": 606.16704,
+      "events_min_onset_s": 13.76256,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 623.862,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5063,
+      "n_times_out": 5063,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 225,
+      "events_out": 225,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5063,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 225,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 225,
+      "events_tsv": 225,
+      "events_max_onset_s": 605.30688,
+      "events_min_onset_s": 26.78784,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 622.141,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4890,
+      "n_times_out": 4890,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 224,
+      "events_out": 224,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4890,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 224,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 224,
+      "events_tsv": 224,
+      "events_max_onset_s": 588.71808,
+      "events_min_onset_s": 12.65664,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 600.883,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4874,
+      "n_times_out": 4874,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 222,
+      "events_out": 222,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4874,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 222,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 222,
+      "events_tsv": 222,
+      "events_max_onset_s": 583.18848,
+      "events_min_onset_s": 12.04224,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 598.917,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4971,
+      "n_times_out": 4971,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 222,
+      "events_out": 222,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4971,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 222,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 222,
+      "events_tsv": 222,
+      "events_max_onset_s": 592.15872,
+      "events_min_onset_s": 22.7328,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 610.836,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4812,
+      "n_times_out": 4812,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 226,
+      "events_out": 226,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4812,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 226,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 226,
+      "events_tsv": 226,
+      "events_max_onset_s": 572.12928,
+      "events_min_onset_s": 11.6736,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 591.299,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4887,
+      "n_times_out": 4887,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 229,
+      "events_out": 229,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4887,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 229,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 229,
+      "events_tsv": 229,
+      "events_max_onset_s": 582.32832,
+      "events_min_onset_s": 13.02528,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 600.515,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4869,
+      "n_times_out": 4869,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 221,
+      "events_out": 221,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4869,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 221,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 221,
+      "events_tsv": 221,
+      "events_max_onset_s": 584.66304,
+      "events_min_onset_s": 25.8048,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 598.303,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4765,
+      "n_times_out": 4765,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 222,
+      "events_out": 222,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4765,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 222,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 222,
+      "events_tsv": 222,
+      "events_max_onset_s": 569.79456,
+      "events_min_onset_s": 13.39392,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 585.523,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4766,
+      "n_times_out": 4766,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 224,
+      "events_out": 224,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4766,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 224,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 224,
+      "events_tsv": 224,
+      "events_max_onset_s": 568.9344,
+      "events_min_onset_s": 13.5168,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 585.646,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4839,
+      "n_times_out": 4839,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 226,
+      "events_out": 226,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4839,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 226,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 226,
+      "events_tsv": 226,
+      "events_max_onset_s": 581.8368,
+      "events_min_onset_s": 20.39808,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 594.616,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4775,
+      "n_times_out": 4775,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 227,
+      "events_out": 227,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4775,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 227,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 227,
+      "events_tsv": 227,
+      "events_max_onset_s": 570.1632,
+      "events_min_onset_s": 13.5168,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 586.752,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4782,
+      "n_times_out": 4782,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 229,
+      "events_out": 229,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4782,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 229,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 229,
+      "events_tsv": 229,
+      "events_max_onset_s": 571.63776,
+      "events_min_onset_s": 15.11424,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 587.612,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 9661,
+      "n_times_out": 9661,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 455,
+      "events_out": 455,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 9661,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 455,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 455,
+      "events_tsv": 455,
+      "events_max_onset_s": 1164.41088,
+      "events_min_onset_s": 30.47424,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 1187.14,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4805,
+      "n_times_out": 4805,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 229,
+      "events_out": 229,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4805,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 229,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 229,
+      "events_tsv": 229,
+      "events_max_onset_s": 574.58688,
+      "events_min_onset_s": 14.49984,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 590.438,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-workingmemory_run-1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5027,
+      "n_times_out": 5027,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 222,
+      "events_out": 222,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5027,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 222,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 222,
+      "events_tsv": 222,
+      "events_max_onset_s": 601.00608,
+      "events_min_onset_s": 37.72416,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 617.718,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-workingmemory_run-2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4845,
+      "n_times_out": 4845,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 225,
+      "events_out": 225,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4845,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 225,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 225,
+      "events_tsv": 225,
+      "events_max_onset_s": 576.55296,
+      "events_min_onset_s": 13.27104,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 595.354,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-workingmemory_run-3_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4839,
+      "n_times_out": 4839,
+      "n_ch_src": 408,
+      "n_ch_out": 408,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 225,
+      "events_out": 225,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4839,
+      "mne_n_ch": 408,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 225,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 225,
+      "events_tsv": 225,
+      "events_max_onset_s": 578.39616,
+      "events_min_onset_s": 12.53376,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 594.616,
+      "pos_dim": 0,
+      "n_channels": 408,
+      "types": {
+        "NIRSCWAMPLITUDE": 408
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 78
+  },
+  "subjects": 27,
+  "subjects_census": "unknown",
+  "subjects_expected": 27,
+  "hours": 13.264,
+  "n_ok": 78,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 395.7
+}

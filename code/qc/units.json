@@ -1,0 +1,80 @@
+{
+ "id": "mendeley_4p7952v4vc",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/l9/corr/mendeley_4p7952v4vc/bids",
+ "n_recordings": 78,
+ "n_read": 78,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 78,
+   "verdict": "NOTE",
+   "verdict_counts": {
+    "OK": 53,
+    "NOTE": 25
+   },
+   "reasons": {
+    "100% of channels have non-positive samples, 1% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 10,
+    "100% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 5,
+    "100% of channels have non-positive samples, 5% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 1,
+    "100% of channels have non-positive samples, 3% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 2,
+    "100% of channels have non-positive samples, 4% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 2,
+    "100% of channels have non-positive samples, 0% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 5
+   },
+   "units_channels_tsv": {
+    "n/a": 31824
+   },
+   "units_snirf": {
+    "none": 31824
+   },
+   "median_channel_sd_p50": 5.89474,
+   "median_channel_sd_range": [
+    3.54616,
+    29.9712
+   ],
+   "median_level_p50": 121.203,
+   "magnitude_suggests": {},
+   "flag_examples": [
+    "sub-01/nirs/sub-01_task-workingmemory_run-2_nirs.snirf",
+    "sub-02/nirs/sub-02_task-workingmemory_run-1_nirs.snirf",
+    "sub-02/nirs/sub-02_task-workingmemory_run-2_nirs.snirf",
+    "sub-02/nirs/sub-02_task-workingmemory_run-3_nirs.snirf",
+    "sub-03/nirs/sub-03_task-workingmemory_run-1_nirs.snirf",
+    "sub-03/nirs/sub-03_task-workingmemory_run-2_nirs.snirf",
+    "sub-03/nirs/sub-03_task-workingmemory_run-3_nirs.snirf",
+    "sub-04/nirs/sub-04_task-workingmemory_run-1_nirs.snirf",
+    "sub-04/nirs/sub-04_task-workingmemory_run-2_nirs.snirf",
+    "sub-04/nirs/sub-04_task-workingmemory_run-3_nirs.snirf"
+   ]
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "8.13802": 78
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 78
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 76,
+  "events_total": 17232,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [
+  "raw (note): 100% of channels have non-positive samples, 1% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)"
+ ],
+ "verdict": "OK",
+ "seconds": 33.3
+}
