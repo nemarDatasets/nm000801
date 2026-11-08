@@ -5,5 +5,8 @@
   "NIRSSourceOptodeCount": 204,
   "NIRSDetectorOptodeCount": 204,
   "RecordingDuration": 600.883,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "OBELAB",
+  "ManufacturersModelName": "NIRSIT",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, over prefrontal cortex, orbitofrontal cortex (BA11), frontopolar cortex (BA10) (see README)"
 }

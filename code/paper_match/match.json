@@ -1,0 +1,348 @@
+{
+ "nm": "nm000801",
+ "written_utc": "2026-11-08T16:54:29Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000801",
+  "branch": "main",
+  "sha": "21e277a1770b6718c219038cb2005d2008792d88",
+  "commit_date": "2026-11-05T20:55:01+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:28:05Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1002/hbm.26619",
+  "title": "Wearable functional near‐infrared spectroscopy for measuring dissociable activation dynamics of prefrontal cortex subregions during working memory",
+  "source_kind": "NCBI PMC efetch (OA JATS)",
+  "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338",
+  "indexed_text": "text/nm000801__0.txt",
+  "kind": "paper",
+  "first_author": "Jung Han Shin",
+  "year": 2024,
+  "licence_of_this_copy": "creativecommons.org/licenses/by-nc-nd/4.0/",
+  "plain_text": "text/nm000801.txt",
+  "meta": "text/nm000801.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "Mendeley record 10.17632/4p7952v4vc: NIRSIT data of the PFC delayed-match-to-sample study (raw files + preprocessed .mat)",
+    "deposit": "ReferencesAndLinks https://doi.org/10.17632/4p7952v4vc and https://doi.org/10.1002/hbm.26619",
+    "quote": "We used a high-density frontal lobe fNIRS system (NIRSIT) to measure spatiotemporal dissociation of neural activation across the PFC during a delayed-match-to-sample task.",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.17632%2F4p7952v4vc [repository record (DataCite / repository API); paper doi:10.17632/4p7952v4vc; record > description (Abstract), paragraph 4 of text/nm000801__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "26 healthy adults (2 excluded from neural analysis), 3 runs each",
+    "deposit": "27 sub-* folders, 78 recordings",
+    "quote": "Participants were 26 healthy adults (mean ± std: 21.69 ± 2.19 years of age, 12 female)",
+    "location": "METHODS > Behavioral task design",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Behavioral task design, paragraph 26 of text/nm000801__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "delayed match-to-sample working memory task, 90 trials in three runs",
+    "deposit": "TaskName workingmemory",
+    "quote": "Each participant performed 90 trials, divided into three runs, with a short break between each run.",
+    "location": "METHODS > Behavioral task design",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Behavioral task design, paragraph 24 of text/nm000801__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "NIRSIT (OBELAB), 24 sources / 32 detectors, 48 main channels, 780/850 nm, ~8 Hz",
+    "deposit": "OBELAB NIRSIT CSV export; 204 channels x 780/850 nm; 8.138 Hz",
+    "quote": "Neural activity was measured using NIRSIT (OBELAB, Korea), a wearable fNIRS device with 24 light sources and 32 detectors covering the entirety of the forehead",
+    "location": "METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition, paragraph 17 of text/nm000801__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Jung Han Shin (first author), KAIST",
+    "deposit": "Authors: Junghan Shin"
+   },
+   {
+    "what": "dates",
+    "paper": "Human Brain Mapping 2024",
+    "deposit": "Mendeley record 2022; Name '(Shin et al. 2024)'"
+   }
+  ],
+  "note": "deposit has 27 subject folders vs 26 participants in the paper (finalize marks it; the release may include one extra or split subject)"
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": null,
+   "paper": {
+    "value": "OBELAB",
+    "quote": "Neural activity was measured using NIRSIT (OBELAB, Korea), a wearable fNIRS device with 24 light sources and 32 detectors",
+    "location": "METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition, paragraph 17 of text/nm000801__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "NIRSIT",
+    "quote": "Neural activity was measured using NIRSIT (OBELAB, Korea), a wearable fNIRS device with 24 light sources and 32 detectors",
+    "location": "METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition, paragraph 17 of text/nm000801__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     780,
+     850
+    ],
+    "file": "sub-01/nirs/sub-01_task-workingmemory_run-1_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     780,
+     850
+    ],
+    "quote": "from each wavelength (780 and 850 nm, under 5 mW of power)",
+    "location": "METHODS > Neural activity measurement using fNIRS > Preprocessing and quality control",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > Preprocessing and quality control, paragraph 20 of text/nm000801__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 8.13802,
+    "file": "sub-01/nirs/sub-01_task-workingmemory_run-1_nirs.json (SamplingFrequency; 1 distinct value(s) over 78 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "which covers the lateral PFC with 48 main channels with a sampling rate of about 8 Hz",
+    "location": "INTRODUCTION",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; INTRODUCTION, paragraph 15 of text/nm000801__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "'about 8 Hz'"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 204,
+    "file": "sub-01/nirs/sub-01_task-workingmemory_run-1_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 78 sidecars)"
+   },
+   "paper": {
+    "value": 24,
+    "quote": "a wearable fNIRS device with 24 light sources and 32 detectors covering the entirety of the forehead",
+    "location": "METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition, paragraph 17 of text/nm000801__0.txt]"
+   },
+   "verdict": "disagree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 204,
+    "file": "sub-01/nirs/sub-01_task-workingmemory_run-1_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 78 sidecars)"
+   },
+   "paper": {
+    "value": 32,
+    "quote": "a wearable fNIRS device with 24 light sources and 32 detectors covering the entirety of the forehead",
+    "location": "METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition, paragraph 17 of text/nm000801__0.txt]"
+   },
+   "verdict": "disagree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 204,
+    "file": "sub-01/nirs/sub-01_task-workingmemory_run-1_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 48,
+    "quote": "The main 48 channels were constructed by pairing sources and detectors at a 3‐cm horizontal distance || An additional 68 channels were used for supplementary analyses (20 channels with 3‐cm source–det [...]",
+    "location": "METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition, paragraph 17 of text/nm000801__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "48 main channels; 68 more (20 at 3 cm vertical, 48 at 3.35 cm) plus 2.12 cm channels; the files hold 204 channels"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": [
+     30,
+     33.5,
+     21.2
+    ],
+    "quote": "The main 48 channels were constructed by pairing sources and detectors at a 3‐cm horizontal distance || 48 channels with 3.35‐cm source–detector distance || we performed the regression using our 2.12 [...]",
+    "location": "METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition ; METHODS > Neural activity measurement using fNIRS > Preprocessing and quality control",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition, paragraph 17 of text/nm000801__0.txt] ; https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > Preprocessing and quality control, paragraph 21 of text/nm000801__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "30 mm main channels; 33.5 mm and 21.2 mm channels also present"
+  },
+  {
+   "fact": "placement.system",
+   "deposit": {
+    "value": "Other (n/a)",
+    "file": "sub-01/nirs/sub-01_coordsystem.json (NIRSCoordinateSystem / Units)"
+   },
+   "paper": {
+    "value": "10-20",
+    "quote": "The NIRSIT device was placed on the participants' head according to the conventional 10–20 system (Singh et al., 2005) by using the reference points marked on the device.",
+    "location": "METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition, paragraph 19 of text/nm000801__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "wearable NIRSIT headset covering the forehead (reference points marked on the device)",
+    "quote": "a wearable fNIRS device with 24 light sources and 32 detectors covering the entirety of the forehead || by using the reference points marked on the device",
+    "location": "METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition, paragraph 17 of text/nm000801__0.txt] ; https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > fNIRS device settings and data acquisition, paragraph 19 of text/nm000801__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "prefrontal cortex",
+     "orbitofrontal cortex (BA11)",
+     "frontopolar cortex (BA10)",
+     "dorsolateral PFC (BA9, BA46)",
+     "ventrolateral PFC (BA45)"
+    ],
+    "quote": "each channel was assigned to one of the following subregions of the PFC: OFC (BA11), FP (BA10), dlPFC (BA9 and 46), and vlPFC (BA45)",
+    "location": "RESULTS > Spatiotemporally dissociable PFC neural dynamics",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; RESULTS > Spatiotemporally dissociable PFC neural dynamics, paragraph 35 of text/nm000801__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.short_separation",
+   "deposit": null,
+   "paper": {
+    "value": "no",
+    "quote": "because this was not feasible with the current apparatus, we performed the regression using our 2.12 cm channels",
+    "location": "METHODS > Neural activity measurement using fNIRS > Preprocessing and quality control",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > Preprocessing and quality control, paragraph 21 of text/nm000801__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "no channels < 1.5 cm; 2.12 cm channels used as a proxy for short-channel regression"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 27,
+    "file": "sub-* folders (27); participants.tsv rows 27"
+   },
+   "paper": {
+    "value": 26,
+    "quote": "Participants were 26 healthy adults (mean ± std: 21.69 ± 2.19 years of age, 12 female) || two subjects were excluded from the neural data analysis",
+    "location": "METHODS > Behavioral task design ; METHODS > Neural activity measurement using fNIRS > Preprocessing and quality control",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Behavioral task design, paragraph 26 of text/nm000801__0.txt] ; https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Neural activity measurement using fNIRS > Preprocessing and quality control, paragraph 22 of text/nm000801__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "26 recorded, 24 in the neural analysis"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 21.69,
+    "quote": "Participants were 26 healthy adults (mean ± std: 21.69 ± 2.19 years of age, 12 female)",
+    "location": "METHODS > Behavioral task design",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Behavioral task design, paragraph 26 of text/nm000801__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": 2.19,
+    "quote": "Participants were 26 healthy adults (mean ± std: 21.69 ± 2.19 years of age, 12 female)",
+    "location": "METHODS > Behavioral task design",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Behavioral task design, paragraph 26 of text/nm000801__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "Participants were 26 healthy adults (mean ± std: 21.69 ± 2.19 years of age, 12 female)",
+    "location": "METHODS > Behavioral task design",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Behavioral task design, paragraph 26 of text/nm000801__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "Participants were 26 healthy adults (mean ± std: 21.69 ± 2.19 years of age, 12 female)",
+    "location": "METHODS > Behavioral task design",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Behavioral task design, paragraph 26 of text/nm000801__0.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Institutional Review Board (IRB) at KAIST, Daejeon, Republic of Korea",
+   "quote": "All experimental procedures were approved by the Institutional Review Board (IRB) at KAIST, Daejeon, Republic of Korea (IRB# KH‐2018‐25).",
+   "location": "METHODS > Behavioral task design",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Behavioral task design, paragraph 26 of text/nm000801__0.txt]"
+  },
+  "protocol_number": {
+   "value": "KH-2018-25",
+   "quote": "All experimental procedures were approved by the Institutional Review Board (IRB) at KAIST, Daejeon, Republic of Korea (IRB# KH‐2018‐25).",
+   "location": "METHODS > Behavioral task design",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Behavioral task design, paragraph 26 of text/nm000801__0.txt]"
+  },
+  "consent": {
+   "value": "written informed consent (monetary compensation)",
+   "quote": "Participants gave written informed consent and received monetary compensation for participation in the study.",
+   "location": "METHODS > Behavioral task design",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10858338 [NCBI PMC efetch (OA JATS); paper doi:10.1002/hbm.26619; METHODS > Behavioral task design, paragraph 26 of text/nm000801__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "Wearable prefrontal fNIRS during working memory in adults (Shin et al. 2024)",
+  "parsed": {
+   "surname": "Shin",
+   "year": 2024
+  },
+  "document_first_author": "Jung Han Shin",
+  "document_year": 2024,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "creativecommons.org/licenses/by-nc-nd/4.0/",
+  "quotes": "short (copy licence does not allow redistribution)",
+  "NIRSPlacementScheme_rule": {
+   "class": "descriptive",
+   "why": "custom/relative placement: short description from the facts-lane placement facts"
+  },
+  "cap_rule": "no cap manufacturer/model named"
+ }
+}

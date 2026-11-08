@@ -26,5 +26,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1002/hbm.26619).",
-  "DatasetVersion": "1.0.1"
+  "DatasetVersion": "1.0.1",
+  "EthicsApprovals": [
+    "All experimental procedures were approved by the Institutional Review Board (IRB) at KAIST, Daejeon, Republic of Korea (IRB# KH‐2018‐25)."
+  ]
 }
