@@ -29,5 +29,9 @@
   "DatasetVersion": "1.0.1",
   "EthicsApprovals": [
     "All experimental procedures were approved by the Institutional Review Board (IRB) at KAIST, Daejeon, Republic of Korea (IRB# KH‐2018‐25)."
+  ],
+  "Funding": [
+    "National Research Foundation of Korea, 2021M3A9E4080780",
+    "National Research Foundation of Korea, 2023R1A2C2005587"
   ]
 }
