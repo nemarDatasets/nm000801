@@ -1,0 +1,62 @@
+{
+ "base": "4ad4b0ab35b1bdea7c36014d6fb702a1bf568cf3",
+ "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "inputs": {
+  "C": {
+   "base": "4ad4b0ab35b1bdea7c36014d6fb702a1bf568cf3",
+   "json_sha256": "7ffa8f4a38b379736fb687e639f249272c3fd017034d009b6b926a3ef843b18f",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000801.json",
+   "ready_sha256": "2a2f81edf67472c8d60b0157a43758384b03c7e6351ff163d1d21f975a1e0fe7"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "C": {
+   "codes_added": 8,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "*",
+     "finding": "round 1: 0 code(s) with a stated meaning, unmapped 8. The Mendeley record (saved in C/web_b/nm000801) gives a marker legend only for the organised .mat files: 'marker (9 for initial fixation start, 1 for middle fixation point, 2 for sample stimulus onset, 3 for delay start, 4 for test stimulus onset, 5 for decision onset, 6 for decision offset)'. trial_type comes from the Marker column of the r...",
+     "quote": "",
+     "source": "C/levels/nm000801.json (wave C round 1, no READY; snapshot C/c2/r1_snapshot)"
+    },
+    {
+     "code": "*",
+     "finding": "event_codes status not_stated; mapped 0; papers: 10.1002/hbm.26619 (oa_html); 10.1002/hbm.26619 (supplement)",
+     "quote": "",
+     "source": "audit317/paper_montage_1111/evidence/nm000801.json (paper round, miner A)"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-workingmemory_events.json"
+   ],
+   "n_levels": 8,
+   "payload_base": "4ad4b0ab35b1bdea7c36014d6fb702a1bf568cf3",
+   "per_file": [
+    {
+     "codes_added": 8,
+     "file": "task-workingmemory_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
