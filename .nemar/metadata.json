@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Wearable prefrontal fNIRS during working memory in adults (Shin et al. 2024)",
-  "description": "This dataset contains wearable high-density prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed-match-to-sample working memory task. Recordings were acquired with an OBELAB NIRSIT system at 780 and 850 nm and converted to BIDS-NIRS (SNIRF) format. The data support analysis of the spatiotemporal dissociation of neural activation dynamics across prefrontal cortex subregions during working memory.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT high-density frontal system (780/850 nm, about 8.138 Hz sampling) while participants performed a delayed-match-to-sample working memory task. Raw light-intensity tables were converted to SNIRF 1.1 without filtering or resampling, and task markers were converted to events.",
+  "title": "Wearable prefrontal fNIRS during a delayed match-to-sample working memory task in healthy adults (Shin et al. 2024)",
+  "description": "This dataset contains wearable, high-density prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed match-to-sample working memory task. Data were acquired with an OBELAB NIRSIT system to characterize the spatiotemporal dissociation of neural activation across prefrontal cortex subregions. The release is converted to BIDS-NIRS (SNIRF) and contains raw continuous-wave amplitude recordings with task events from 27 participants.",
+  "methods_description": "Prefrontal hemodynamic activity was recorded with an OBELAB NIRSIT high-density frontal fNIRS system using 780 and 850 nm wavelengths at about 8.1 Hz while participants performed a delayed match-to-sample working memory task. Raw light-intensity tables were converted to SNIRF continuous-wave amplitude channels without filtering or resampling, and task markers became events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,10 +22,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "wearable"
+      "term": "delayed match-to-sample"
     },
     {
-      "term": "delayed match-to-sample"
+      "term": "wearable neuroimaging"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -55,6 +55,16 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "National Research Foundation of Korea",
+      "award_number": "2021M3A9E4080780"
+    },
+    {
+      "funder_name": "National Research Foundation of Korea",
+      "award_number": "2023R1A2C2005587"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -75,15 +85,5 @@
     ".tsv",
     ".txt"
   ],
-  "funding_references": [
-    {
-      "funder_name": "National Research Foundation of Korea",
-      "award_number": "2021M3A9E4080780"
-    },
-    {
-      "funder_name": "National Research Foundation of Korea",
-      "award_number": "2023R1A2C2005587"
-    }
-  ],
-  "source_hash": "2b9da6822049533f2e8e8f1144f9b787a5b1c2af78b26c90c0064d59ad926c7f"
+  "source_hash": "4f028b9a3c4067843da2a17511d2889ca467a4fa63ff7a8bad55b3800d834bff"
 }
