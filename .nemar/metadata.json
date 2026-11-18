@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Wearable prefrontal fNIRS during a delayed match-to-sample working memory task in healthy adults (Shin et al. 2024)",
-  "description": "Wearable high-density prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed match-to-sample working memory task. Data were acquired with an OBELAB NIRSIT system (780/850 nm) to characterize spatiotemporal dissociation of neural activation across prefrontal cortex subregions. This BIDS-NIRS (SNIRF) copy contains 78 recordings from 27 participants, with task events.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT device at about 8.138 Hz using two wavelengths (780 and 850 nm) over the prefrontal cortex while participants performed a delayed match-to-sample working memory task. Raw light-intensity tables were converted to SNIRF as CW amplitude channels without filtering or resampling, and task markers were converted to events.",
+  "description": "Wearable high-density prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed match-to-sample working memory task. Data were acquired with an OBELAB NIRSIT system to characterize spatiotemporal dissociation of neural activation across prefrontal cortex subregions. This copy is converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release and includes 78 recordings from 27 participants.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT device at 780 and 850 nm (about 8.138 Hz sampling) over the prefrontal cortex while participants performed a delayed match-to-sample working memory task. Raw light-intensity tables were converted to SNIRF as CW amplitude channels without filtering or resampling, and task markers became events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,5 +85,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "d1f17d26d814e14ca7075c4ab1a12695e89a57887fb8de7b0a9cb2fa3dafa7a0"
+  "source_hash": "1d8310c14659e6a5e3d1b135f6f43a49c791a8faabfb087a082cd3b94b5ee28b"
 }
