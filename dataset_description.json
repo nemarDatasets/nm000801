@@ -1,5 +1,5 @@
 {
-  "Name": "Wearable prefrontal fNIRS during a delayed match-to-sample working memory task in healthy adults (Shin et al. 2024)",
+  "Name": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
