@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Wearable prefrontal fNIRS during a delayed match-to-sample working memory task in healthy adults (Shin et al. 2024)",
-  "description": "This dataset contains wearable high-density prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed match-to-sample working memory task. Recordings were acquired with an OBELAB NIRSIT device to characterize spatiotemporal dissociation of neural activation across prefrontal cortex subregions. The data are provided as raw CW-amplitude SNIRF files in BIDS-NIRS format, with task events, converted from a public Mendeley Data release.",
-  "methods_description": "Prefrontal activity was measured with an OBELAB NIRSIT continuous-wave fNIRS system (780 and 850 nm, about 8.138 Hz sampling) while participants performed a delayed match-to-sample working memory task. Raw intensity tables were converted to SNIRF with stimulus markers as events.",
+  "title": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
+  "description": "This dataset contains wearable high-density prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed match-to-sample working memory task. Recordings were made with an OBELAB NIRSIT system and capture the spatiotemporal dissociation of neural activation across prefrontal cortex subregions. The data are a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, with continuous-wave amplitude data and task events.",
+  "methods_description": "Prefrontal activity was measured with an OBELAB NIRSIT high-density frontal fNIRS system (780 and 850 nm, about 8.138 Hz sampling) while participants performed a delayed match-to-sample working memory task. Raw CSV intensity exports were converted to SNIRF 1.1 with stimulus markers as events, and no filtering or resampling was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,7 +83,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "59a79a2f07c43d4ca9cdc0b104637f5f7efa1731bb54ab7858ba596ff6b5bf7a"
+  "source_hash": "a54cef73d7c81f83587f775d1d7a68ce8974a0b5f382d9803634955b9176aa92"
 }
