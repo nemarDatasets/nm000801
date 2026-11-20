@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Wearable prefrontal fNIRS during a delayed match-to-sample working memory task in healthy adults (Shin et al. 2024)",
-  "description": "Wearable high-density prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed match-to-sample working memory task. Data were acquired with an OBELAB NIRSIT system to examine spatiotemporal dissociation of activation dynamics across prefrontal cortex subregions. This copy is converted to BIDS-NIRS (SNIRF) with continuous-wave amplitude channels at 780 and 850 nm, task events, and 27 subjects across 78 recordings.",
-  "methods_description": "Prefrontal activity was measured with the OBELAB NIRSIT high-density frontal fNIRS system (780/850 nm, about 8.14 Hz sampling) while participants performed a delayed match-to-sample working memory task. Raw light-intensity tables were converted to SNIRF without filtering or resampling, and stimulus markers became events.",
+  "description": "This dataset contains wearable high-density prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed match-to-sample working memory task. Recordings were acquired with an OBELAB NIRSIT device to characterize spatiotemporal dissociation of neural activation across prefrontal cortex subregions. The data are provided as raw CW-amplitude SNIRF files in BIDS-NIRS format, with task events, converted from a public Mendeley Data release.",
+  "methods_description": "Prefrontal activity was measured with an OBELAB NIRSIT continuous-wave fNIRS system (780 and 850 nm, about 8.138 Hz sampling) while participants performed a delayed match-to-sample working memory task. Raw intensity tables were converted to SNIRF with stimulus markers as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,7 +17,9 @@
       "term": "working memory"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
       "term": "delayed match-to-sample"
@@ -83,5 +85,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "fa1a724e8c5f535f31b50e7a3b067d8e0f0b4e9ee10c7d21b2b845eb98bad887"
+  "source_hash": "59a79a2f07c43d4ca9cdc0b104637f5f7efa1731bb54ab7858ba596ff6b5bf7a"
 }
