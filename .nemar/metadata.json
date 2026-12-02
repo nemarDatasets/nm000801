@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
-  "description": "Wearable high-density prefrontal fNIRS recordings (OBELAB NIRSIT, 780/850 nm) from healthy adults performing a delayed match-to-sample working memory task. The dataset supports investigation of the spatiotemporal dissociation of neural activation across prefrontal cortex subregions. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, containing raw continuous-wave amplitude data and task events.",
-  "methods_description": "Prefrontal activity was measured with a high-density frontal fNIRS system (OBELAB NIRSIT, 780 and 850 nm, about 8.1 Hz sampling) while participants performed a delayed match-to-sample working memory task. Raw light-intensity tables were converted to SNIRF continuous-wave amplitude channels without filtering or resampling, and marker codes were converted to events.",
+  "description": "Wearable high-density prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed match-to-sample working memory task. The data were collected with an OBELAB NIRSIT system to examine the spatiotemporal dissociation of neural activation across prefrontal cortex subregions. This copy is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, covering 27 participants and 78 recordings.",
+  "methods_description": "Prefrontal hemodynamic activity was recorded with an OBELAB NIRSIT continuous-wave fNIRS system at 780 and 850 nm, sampled at about 8.14 Hz, during a delayed match-to-sample working memory task. Raw light-intensity tables were converted unchanged to SNIRF with task events from marker columns.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,9 +28,7 @@
       "term": "wearable neuroimaging"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "NIRSIT"
     }
   ],
   "related_identifiers": [
@@ -78,7 +76,6 @@
     ".json",
     ".mat",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -86,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c7f77d2af640cd42a215ab00491e11d608a389fe1d0300e8ab18a94b9f92a751"
+  "source_hash": "188b202e88914140a071d3c11cb7af9009477923b45de3c9e428fa23c5e4f29d"
 }
