@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 RESEARCH DETAILS We used a high-density frontal lobe fNIRS system (NIRSIT) to measure spatiotemporal dissociation of neural activation across the PFC during a delayed-match-to-sample task. After the appearance of the sample stimulus, we observed an immediate increase in activity in the ventral [...]
 
+
+## Citation and contact
+
+Junghan Shin. "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory". https://data.mendeley.com/datasets/4p7952v4vc. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: mendeley (mendeley:4p7952v4vc)
@@ -19,6 +24,17 @@ RESEARCH DETAILS We used a high-density frontal lobe fNIRS system (NIRSIT) to me
 - Publication year: 2022
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1002/hbm.26619 (Wearable functional near‐infrared spectroscopy for measuring dissociable activation dynamics of prefrontal cortex subregions during working memory) [paper link (confirmed, reverse;title)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: All experimental procedures were approved by the Institutional Review Board (IRB) at KAIST, Daejeon, Republic of Korea (IRB# KH‐2018‐25)..
+
+
+## At a glance
+
+- 27 participant(s); 78 SNIRF recording(s); task(s): workingmemory; device (sidecar): OBELAB NIRSIT; sampling 8.13802 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
