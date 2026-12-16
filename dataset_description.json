@@ -22,13 +22,14 @@
   "SourceDatasets": [
     {
       "DOI": "10.17632/4p7952v4vc",
-      "URL": "https://data.mendeley.com/datasets/4p7952v4vc"
+      "URL": "https://data.mendeley.com/datasets/4p7952v4vc",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1002/hbm.26619).",
   "DatasetVersion": "1.0.15",
   "EthicsApprovals": [
-    "All experimental procedures were approved by the Institutional Review Board (IRB) at KAIST, Daejeon, Republic of Korea (IRB# KH‐2018‐25)."
+    "All experimental procedures were approved by the Institutional Review Board (IRB) at KAIST, Daejeon, Republic of Korea (IRB# KH\u20102018\u201025)."
   ],
   "Funding": [
     "National Research Foundation of Korea, 2021M3A9E4080780",

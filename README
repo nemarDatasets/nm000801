@@ -13,7 +13,7 @@ RESEARCH DETAILS We used a high-density frontal lobe fNIRS system (NIRSIT) to me
 
 ## Citation and contact
 
-Junghan Shin. "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory". https://data.mendeley.com/datasets/4p7952v4vc. This deposit is a signal-identical BIDS conversion of that release.
+Junghan Shin. "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory". https://data.mendeley.com/datasets/4p7952v4vc. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -34,7 +34,7 @@ Junghan Shin. "Temporal dynamics of fNIRS-based neural activity across prefronta
 
 ## At a glance
 
-- 27 participant(s); 78 SNIRF recording(s); task(s): workingmemory; device (sidecar): OBELAB NIRSIT; sampling 8.13802 Hz (conversion is signal-identical; details in Conversion below).
+- 27 participant(s); 78 SNIRF recording(s); task(s): workingmemory; device (sidecar): OBELAB NIRSIT; sampling 8.13802 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
