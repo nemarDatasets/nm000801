@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
-  "description": "Wearable high-density prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed match-to-sample working memory task. The data were collected with an OBELAB NIRSIT system to examine the spatiotemporal dissociation of neural activation across prefrontal cortex subregions. This copy is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, covering 27 participants and 78 recordings.",
-  "methods_description": "Prefrontal hemodynamic activity was recorded with an OBELAB NIRSIT continuous-wave fNIRS system at 780 and 850 nm, sampled at about 8.14 Hz, during a delayed match-to-sample working memory task. Raw light-intensity tables were converted unchanged to SNIRF with task events from marker columns.",
+  "description": "This dataset contains wearable, high-density prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed match-to-sample working memory task. It was collected to characterize the spatiotemporal dissociation of neural activation across prefrontal cortex subregions. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, with 27 participants and 78 recordings.",
+  "methods_description": "Prefrontal hemodynamic activity was recorded with an OBELAB NIRSIT high-density frontal fNIRS system (780 and 850 nm, about 8.14 Hz sampling) during a delayed match-to-sample working memory task. Raw light-intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling, and task markers were converted to events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,9 @@
       "term": "wearable neuroimaging"
     },
     {
-      "term": "NIRSIT"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -73,6 +75,7 @@
   ],
   "formats": [
     ".csv",
+    ".html",
     ".json",
     ".mat",
     ".md",
@@ -83,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "188b202e88914140a071d3c11cb7af9009477923b45de3c9e428fa23c5e4f29d"
+  "source_hash": "8dc5a40f916a901c273fb94f1a023686c513c8a0a8d4c825f500f7665061043d"
 }
