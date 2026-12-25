@@ -1,5 +1,7 @@
 # Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 In short: Wearable prefrontal fNIRS during a delayed match-to-sample working memory task in healthy adults (Shin et al. 2024).
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1002%2Fhbm.26619-blue)](https://doi.org/10.1002/hbm.26619)
