@@ -1,10 +1,7 @@
-# code/ of this NEMAR deposit
+# Conversion and quality checks
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit ca02b73ce3 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/mendeley_4p7952v4vc.json when one was used).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/mendeley_4p7952v4vc/ into a new directory (python + requirements.txt).
-- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
-- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.
-- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
-- summary.json: conversion summary written by the converter.
+The conversion scripts and configuration are based on converter revision ca02b73ce3. Local paths and contact addresses have been removed or made relative. Historical reports describe the original conversion, before later metadata and probe corrections.
+
+To use conversion/run.sh, first obtain Mendeley Data V1 (https://doi.org/10.17632/4p7952v4vc.1) and supply its raw CSV files in sourcedata/mendeley_4p7952v4vc/ under a separate working copy. The source files are external. The original converter uses export indices for both optode counts. Use the current sidecars for physical instrument specifications.
+
+The pipeline scripts are archival and depend on the original processing environment. The processing example requires verified optical geometry for distance-dependent analyses. The exported placeholders cannot provide it. The qc and review directories contain historical checks. The current NeuralReport is under derivatives/neuralreport/ at the dataset root.

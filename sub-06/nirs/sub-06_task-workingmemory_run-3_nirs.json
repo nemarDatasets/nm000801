@@ -2,12 +2,14 @@
   "TaskName": "workingmemory",
   "SamplingFrequency": 8.13802,
   "NIRSChannelCount": 408,
-  "NIRSSourceOptodeCount": 204,
-  "NIRSDetectorOptodeCount": 204,
+  "NIRSSourceOptodeCount": 24,
+  "NIRSDetectorOptodeCount": 32,
   "RecordingDuration": 585.646,
   "RecordingType": "continuous",
   "Manufacturer": "OBELAB",
   "ManufacturersModelName": "NIRSIT",
-  "NIRSPlacementScheme": "montage relative to the 10-20 system, over prefrontal cortex, orbitofrontal cortex (BA11), frontopolar cortex (BA10) (see README)",
-  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+  "NIRSPlacementScheme": "Forehead coverage over prefrontal cortex using the NIRSIT headset.",
+  "SNIRFContainerNotes": "S<k> and D<k> are paired placeholders for export channel k (1–204). They encode column order only. The physical source and detector for each channel are unknown. Do not infer distances or geometry from these indices. The SNIRF probe contains 204 entries per placeholder type with NaN coordinates.",
+  "OptodeCountDescription": "Physical counts from Shin et al. (doi:10.1002/hbm.26619), Methods. The CSV export contains 204 numbered channels measured at 780 and 850 nm, yielding 408 CW amplitude time series.",
+  "TaskDescription": "Delayed match-to-sample working memory task."
 }

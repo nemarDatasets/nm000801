@@ -8,12 +8,12 @@
 - Events: 17232 events in 76 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
 
-## Channels (channels.json, recordings.tsv, PNG)
+## Channels (channels.json, recordings.tsv)
 
 - Channels per recording: {"408": 78}; subjects 27; recordings per subject {"2": 3, "3": 24}.
-- Sources used {"204": 78}, detectors used {"204": 78}, S-D pairs {"204": 78}, wavelengths {"780,850": 78}.
-- Channel types: {"raw": 31824}; short channels (pairs per recording): {"0": 78} ({"3D distance < 15 mm": 78}).
-- Layout: CONSISTENT (1 layouts, main layout in 1.0 of recordings).
+- The 204 source and 204 detector indices counted in each historical QC record are placeholders for 204 export channels at 780 and 850 nm. The instrument has 24 sources and 32 detectors.
+- The 31,824 raw time series have no verified distance information. The historical short-channel count cannot be interpreted physically.
+- All runs use the same column order.
 - Signal: {"n_channels_total": 31824, "pct_channels_flat_gt50": 0.207, "pct_channels_nan_gt50": 0.0, "pct_channels_saturated_gt5": 0.129, "sci_median_of_recordings": 0.817044, "cardiac_frac_median_of_recordings": 0.173602}.
 - Outliers: 7 recordings, 1 subjects (robust z beyond 3.5 on SCI, cardiac power or signal SD; >20% flat/NaN/saturated channels).
 - cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only).

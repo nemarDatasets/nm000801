@@ -1,9 +1,9 @@
 # Review packet: mendeley_4p7952v4vc
 
 - cid: mendeley:4p7952v4vc | family: table | census format: generic:csv | device: OBELAB NIRSIT | licence: CC-BY-4.0 | census hours 13.31 | census participants 24
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_4p7952v4vc/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/c23d9f42a1/scripts/fnirs_bids (commit c23d9f42a1)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/c23d9f42a1/scripts/fnirs_bids/configs/mendeley_4p7952v4vc.json
+- BIDS tree: ./fnirs-bids-20261104/work/mendeley_4p7952v4vc/bids
+- converter snapshot: ./fnirs-bids-20261104/code/c23d9f42a1/scripts/fnirs_bids (commit c23d9f42a1)
+- dataset config: ./fnirs-bids-20261104/code/c23d9f42a1/scripts/fnirs_bids/configs/mendeley_4p7952v4vc.json
 
 ## Gate report
 ```json

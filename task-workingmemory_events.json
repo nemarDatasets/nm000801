@@ -8,19 +8,19 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Description": "Nonzero Marker code in the raw CSV. Definitions for 1–6 follow the Mendeley V1 record.",
     "Levels": {
-      "1": "meaning not stated in the source",
-      "2": "meaning not stated in the source",
-      "3": "meaning not stated in the source",
-      "4": "meaning not stated in the source",
-      "5": "meaning not stated in the source",
-      "6": "meaning not stated in the source",
-      "7": "meaning not stated in the source",
-      "8": "meaning not stated in the source"
+      "1": "Middle fixation point",
+      "2": "Sample stimulus onset",
+      "3": "Delay start",
+      "4": "Test stimulus onset",
+      "5": "Decision onset",
+      "6": "Decision offset",
+      "7": "Undocumented raw marker 7",
+      "8": "Undocumented raw marker 8"
     }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Unit stimulus amplitude assigned by the converter. The original marker code is in trial_type."
   }
 }

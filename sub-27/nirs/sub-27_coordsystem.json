@@ -1,5 +1,5 @@
 {
   "NIRSCoordinateSystem": "Other",
   "NIRSCoordinateUnits": "n/a",
-  "NIRSCoordinateSystemDescription": "The source file stores no optode positions; optodes.tsv coordinates are n/a."
+  "NIRSCoordinateSystemDescription": "S<k> and D<k> are paired placeholders for export channel k (1–204). They encode column order only. The physical source and detector for each channel are unknown. Do not infer distances or geometry from these indices. Coordinates are unavailable."
 }

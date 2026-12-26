@@ -94,7 +94,7 @@
  "size_gb": "2.09",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 80 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/4p7952v4vc",
+ "local_path": "./fnirs500-20261103/data/mendeley/4p7952v4vc",
  "mirrors": "none",
  "flags": "channels_max 417 > 300",
  "notes": "none",
