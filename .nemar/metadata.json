@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
-  "description": "This dataset provides raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 27 participants performing a delayed match-to-sample working memory task. It is a BIDS-NIRS conversion of a public Mendeley Data release, comprising 78 SNIRF recordings acquired with an OBELAB NIRSIT headset over the forehead. Events and the full optical export (780 and 850 nm) are retained without resampling or filtering.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT headset (24 sources, 32 detectors) at approximately 8 Hz over the forehead during a delayed match-to-sample working memory task. Each recording has 204 export channels at 780 and 850 nm. The conversion kept the intensity samples without resampling, filtering or scaling.",
+  "description": "Raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 27 participants performing a delayed match-to-sample working memory task. The BIDS-NIRS conversion contains 78 SNIRF recordings acquired with an OBELAB NIRSIT headset (24 sources, 32 detectors) over the forehead, with 204 export channels at 780 and 850 nm, and event markers for task phases. The export channel indices map to placeholder source/detector labels (S<k>/D<k>) that reflect column order only; they do not identify physical optodes, and probe positions are unavailable (NaN), so they should not be used to infer distances or anatomical locations. The Mendeley record describes 27 participants with three exclusions (24 remaining), whereas the article reports 26 participants with two exclusions (24 remaining); the sources do not explain this discrepancy, and the dataset includes recordings from participants excluded from the published analysis. The data support investigation of the temporal dynamics of activity across prefrontal subregions during working memory.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT headset (24 sources, 32 detectors) at about 8 Hz while participants performed a delayed match-to-sample working memory task. The source CSV exports were converted to SNIRF/BIDS-NIRS without resampling, filtering or scaling, and stimulus markers were converted to events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -12,6 +12,9 @@
   "keywords": [
     {
       "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "Memory, Short-Term",
@@ -26,11 +29,6 @@
     },
     {
       "term": "delayed match-to-sample"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "BIDS-NIRS"
@@ -92,5 +90,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b921459f459d97480666b8d11f6bcbad2d11baa96e69a28d63d443786c1956ac"
+  "source_hash": "78564e7323ce5d17df69a1dcab6bfa245606989ca83df6a216a3e0ea90cdb904"
 }
