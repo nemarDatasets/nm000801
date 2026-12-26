@@ -1,3 +1,7 @@
+1.0.18	2026-12-26
+  - Clarify sampling precision and historical references to external source files.
+  - Replace the internal census with a portable list of conversion inputs and move historical review artifacts out of the release. Keep the converter and QC scripts.
+
 1.0.17	2026-12-26
   - Add a reproducible check of physical optode counts, export indices, wavelengths and missing coordinates across all 78 runs.
   - Clarify the historical channel comparison, channel status and event timing. Refresh NeuralReport without changing the recordings.
@@ -29,7 +33,7 @@
   - No data value was changed; README and *_nirs.json sidecars document the above.
 
 1.0.12	2026-11-20
-  - Removed the remaining notes that described this dataset as unpublished (sourcedata/README, code/ notes); the licence of the source permits redistribution
+  - Removed the remaining notes that described this dataset as unpublished (the former source documentation, code/ notes); the licence of the source permits redistribution
 
 1.0.11	2026-11-18
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
@@ -62,14 +66,14 @@
   - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1002/hbm.26619).
 
 1.0.3	2026-11-08
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 21e277a1770b; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Added a historical paper comparison and summarized the findings in the README.
   - No copy of the paper added: the licence of the available copy (creativecommons.org/licenses/by-nc-nd/4.0/) does not allow redistribution; citation and short quotes only.
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: Manufacturer, ManufacturersModelName, NIRSPlacementScheme added to 78 sidecar files (descriptive fields stated by the paper); no value from the data changed.
   - README Known issues: 4 disagreement(s) between the paper and the data recorded; the data were kept.
 
 1.0.2	2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (80 files, 2,090,704,004 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - sourcedata/ added: the original release files exactly as downloaded (80 files, 2,090,704,004 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (the former source documentation).
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK (raw (note): 100% of channels have non-positive samples, 1% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 7 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.

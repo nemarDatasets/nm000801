@@ -24,7 +24,7 @@ To check this encoding, run `python code/qc/check_export.py` from the dataset ro
 
 ## Conversion and limitations
 
-The paper reports approximately 8 Hz. The exported interval of 0.12288 seconds corresponds to 8.13802 Hz. The conversion retained the intensity samples without resampling, filtering or scaling. Intensity units are unspecified. All runs include zero or negative values, for which log-based optical density is undefined. The converter labels a channel bad only if all its samples are NaN. A good label therefore does not guarantee positive intensities or inclusion in the study’s analysis.
+The paper reports approximately 8 Hz. The exported interval of 0.12288 seconds corresponds to 8.13802 Hz (8.14 Hz rounded to two decimals). The conversion retained the intensity samples without resampling, filtering or scaling. Intensity units are unspecified. All runs include zero or negative values, for which log-based optical density is undefined. The converter labels a channel bad only if all its samples are NaN. A good label therefore does not guarantee positive intensities or inclusion in the study’s analysis.
 
 The original CSV files, header SNR values, battery and motion columns, and both preprocessed MATLAB files remain upstream. The conversion scripts and historical QC notes are under `code/`. The current QC report is in `derivatives/neuralreport/report.html`.
 

@@ -1,0 +1,632 @@
+{
+  "exts": {
+    "csv": 78,
+    "mat": 2
+  },
+  "recordings": [
+    {
+      "format": "generic:csv",
+      "path": "1-1.csv",
+      "size": 16616581,
+      "fs": 8.138,
+      "n_samples": 5405,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "9-1.csv",
+      "size": 15721204,
+      "fs": 8.138,
+      "n_samples": 5092,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "12-1.csv",
+      "size": 15740620,
+      "fs": 8.138,
+      "n_samples": 4946,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "14-1.csv",
+      "size": 15273443,
+      "fs": 8.138,
+      "n_samples": 4993,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "23-3.csv",
+      "size": 15361585,
+      "fs": 8.138,
+      "n_samples": 4895,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "1-2.csv",
+      "size": 17269884,
+      "fs": 8.138,
+      "n_samples": 5676,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "21-1.csv",
+      "size": 16073371,
+      "fs": 8.138,
+      "n_samples": 5091,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "13-1.csv",
+      "size": 30056884,
+      "fs": 8.138,
+      "n_samples": 9790,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "7-2.csv",
+      "size": 15263521,
+      "fs": 8.138,
+      "n_samples": 4782,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "25-3.csv",
+      "size": 16143824,
+      "fs": 8.138,
+      "n_samples": 5239,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "15-3.csv",
+      "size": 15357307,
+      "fs": 8.138,
+      "n_samples": 4875,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "25-2.csv",
+      "size": 5683122,
+      "fs": 8.138,
+      "n_samples": 1851,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "16-1.csv",
+      "size": 16374482,
+      "fs": 8.138,
+      "n_samples": 5204,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "6-1.csv",
+      "size": 14984154,
+      "fs": 8.138,
+      "n_samples": 4892,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "4-2.csv",
+      "size": 15297411,
+      "fs": 8.138,
+      "n_samples": 4907,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "20-1.csv",
+      "size": 15771079,
+      "fs": 8.138,
+      "n_samples": 5165,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "5-2.csv",
+      "size": 15094387,
+      "fs": 8.138,
+      "n_samples": 4840,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "15-1.csv",
+      "size": 15868242,
+      "fs": 8.138,
+      "n_samples": 5038,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "14-3.csv",
+      "size": 14624697,
+      "fs": 8.138,
+      "n_samples": 4748,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "6-2.csv",
+      "size": 14789507,
+      "fs": 8.138,
+      "n_samples": 4778,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "17-1.csv",
+      "size": 15545638,
+      "fs": 8.138,
+      "n_samples": 5038,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "7-3.csv",
+      "size": 15282252,
+      "fs": 8.138,
+      "n_samples": 4811,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "21-2.csv",
+      "size": 15619043,
+      "fs": 8.138,
+      "n_samples": 4991,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "14-2.csv",
+      "size": 14576589,
+      "fs": 8.138,
+      "n_samples": 4771,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "6-3.csv",
+      "size": 15085485,
+      "fs": 8.138,
+      "n_samples": 4801,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "4-1.csv",
+      "size": 15934556,
+      "fs": 8.138,
+      "n_samples": 5073,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "24-2.csv",
+      "size": 7937758,
+      "fs": 8.138,
+      "n_samples": 2580,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "3-2.csv",
+      "size": 17399027,
+      "fs": 8.138,
+      "n_samples": 5565,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "27-3.csv",
+      "size": 9766586,
+      "fs": 8.138,
+      "n_samples": 3100,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "2-3.csv",
+      "size": 15747504,
+      "fs": 8.138,
+      "n_samples": 5056,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "20-3.csv",
+      "size": 15090408,
+      "fs": 8.138,
+      "n_samples": 4981,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "12-3.csv",
+      "size": 15046798,
+      "fs": 8.138,
+      "n_samples": 4836,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "2-2.csv",
+      "size": 14918994,
+      "fs": 8.138,
+      "n_samples": 4887,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "10-1.csv",
+      "size": 16739862,
+      "fs": 8.138,
+      "n_samples": 5373,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "9-3.csv",
+      "size": 15244782,
+      "fs": 8.138,
+      "n_samples": 4871,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "24-3.csv",
+      "size": 14980583,
+      "fs": 8.138,
+      "n_samples": 4821,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "8-3.csv",
+      "size": 15055675,
+      "fs": 8.138,
+      "n_samples": 4817,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "19-3.csv",
+      "size": 9863547,
+      "fs": 8.138,
+      "n_samples": 3174,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "21-3.csv",
+      "size": 15099096,
+      "fs": 8.138,
+      "n_samples": 4870,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "24-1.csv",
+      "size": 14802107,
+      "fs": 8.138,
+      "n_samples": 4810,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "16-2.csv",
+      "size": 16004921,
+      "fs": 8.138,
+      "n_samples": 5062,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "7-1.csv",
+      "size": 15636868,
+      "fs": 8.138,
+      "n_samples": 4866,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "8-1.csv",
+      "size": 29916775,
+      "fs": 8.138,
+      "n_samples": 9697,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "17-2.csv",
+      "size": 15612658,
+      "fs": 8.138,
+      "n_samples": 5064,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "1-3.csv",
+      "size": 15534392,
+      "fs": 8.138,
+      "n_samples": 4928,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "2-1.csv",
+      "size": 17777658,
+      "fs": 8.138,
+      "n_samples": 5817,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "26-1.csv",
+      "size": 16967071,
+      "fs": 8.138,
+      "n_samples": 5562,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "19-2.csv",
+      "size": 15439659,
+      "fs": 8.138,
+      "n_samples": 5029,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "18-1.csv",
+      "size": 15727536,
+      "fs": 8.138,
+      "n_samples": 5066,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "27-2.csv",
+      "size": 15282342,
+      "fs": 8.138,
+      "n_samples": 4852,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "26-3.csv",
+      "size": 15949698,
+      "fs": 8.138,
+      "n_samples": 5057,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "22-3.csv",
+      "size": 12160696,
+      "fs": 8.138,
+      "n_samples": 3944,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "11-1.csv",
+      "size": 16377921,
+      "fs": 8.138,
+      "n_samples": 5234,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "15-2.csv",
+      "size": 15540100,
+      "fs": 8.138,
+      "n_samples": 4916,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "19-1.csv",
+      "size": 16571084,
+      "fs": 8.138,
+      "n_samples": 5322,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "3-3.csv",
+      "size": 15912966,
+      "fs": 8.138,
+      "n_samples": 5110,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "27-1.csv",
+      "size": 15838169,
+      "fs": 8.138,
+      "n_samples": 5034,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "25-1.csv",
+      "size": 15523069,
+      "fs": 8.138,
+      "n_samples": 5097,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "17-3.csv",
+      "size": 15217586,
+      "fs": 8.138,
+      "n_samples": 4949,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "22-2.csv",
+      "size": 15125557,
+      "fs": 8.138,
+      "n_samples": 4919,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "18-3.csv",
+      "size": 17281375,
+      "fs": 8.138,
+      "n_samples": 5541,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "10-3.csv",
+      "size": 14972124,
+      "fs": 8.138,
+      "n_samples": 4818,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "4-3.csv",
+      "size": 15221713,
+      "fs": 8.138,
+      "n_samples": 4888,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "20-2.csv",
+      "size": 15386240,
+      "fs": 8.138,
+      "n_samples": 5044,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "5-1.csv",
+      "size": 15798608,
+      "fs": 8.138,
+      "n_samples": 4990,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "22-1.csv",
+      "size": 13041311,
+      "fs": 8.138,
+      "n_samples": 4267,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "3-1.csv",
+      "size": 16159722,
+      "fs": 8.138,
+      "n_samples": 5381,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "23-1.csv",
+      "size": 19330354,
+      "fs": 8.138,
+      "n_samples": 6235,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "11-3.csv",
+      "size": 15741859,
+      "fs": 8.138,
+      "n_samples": 4963,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "26-2.csv",
+      "size": 15472490,
+      "fs": 8.138,
+      "n_samples": 4960,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "9-2.csv",
+      "size": 15031931,
+      "fs": 8.138,
+      "n_samples": 4868,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "10-2.csv",
+      "size": 15307812,
+      "fs": 8.138,
+      "n_samples": 4923,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "16-3.csv",
+      "size": 15946761,
+      "fs": 8.138,
+      "n_samples": 5071,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "5-3.csv",
+      "size": 15458537,
+      "fs": 8.138,
+      "n_samples": 4909,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "12-2.csv",
+      "size": 15407857,
+      "fs": 8.138,
+      "n_samples": 4863,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "13-3.csv",
+      "size": 14742570,
+      "fs": 8.138,
+      "n_samples": 4787,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "18-2.csv",
+      "size": 11367856,
+      "fs": 8.138,
+      "n_samples": 3683,
+      "n_series": 417
+    },
+    {
+      "format": "generic:csv",
+      "path": "11-2.csv",
+      "size": 15745292,
+      "fs": 8.138,
+      "n_samples": 4942,
+      "n_series": 417
+    }
+  ]
+}
