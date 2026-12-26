@@ -26,7 +26,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite Junghan Shin, Mendeley Data, V1 (doi:10.17632/4p7952v4vc.1) and the study (doi:10.1002/hbm.26619).",
-  "DatasetVersion": "1.0.19",
+  "DatasetVersion": "1.0.20",
   "EthicsApprovals": [
     "All experimental procedures were approved by the Institutional Review Board (IRB) at KAIST, Daejeon, Republic of Korea (IRB# KH‐2018‐25)."
   ],
@@ -34,5 +34,5 @@
     "National Research Foundation of Korea, 2021M3A9E4080780",
     "National Research Foundation of Korea, 2023R1A2C2005587"
   ],
-  "Version": "1.0.19"
+  "Version": "1.0.20"
 }

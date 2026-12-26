@@ -1,3 +1,6 @@
+1.0.20	2026-12-26
+  - Mark three additional amplitude series bad for possible saturation. Document the criterion and extend the channel check. No samples changed.
+
 1.0.19	2026-12-26
   - Summarize the 27 raw participants, 24 analyzed participants and physical versus placeholder optode counts in the README.
   - Document the current channel flags and extend code/qc/check_export.py to verify optode tables and flat windows against all 78 recordings.

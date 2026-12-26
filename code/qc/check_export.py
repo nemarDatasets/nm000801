@@ -35,7 +35,10 @@ def check_run(path):
         width = round(metadata["SamplingFrequency"])
         windows = samples[:len(samples) // width * width].reshape(-1, width, len(channels))
         flat = (np.ptp(windows, axis=1) == 0).mean(axis=0) > 0.20
-        for row, flagged in zip(channels, flat):
+        low, high = np.nanmin(samples, axis=0), np.nanmax(samples, axis=0)
+        extreme = (high > low) & (((samples == high).mean(axis=0) >= 0.5) |
+                                  ((samples == low).mean(axis=0) >= 0.5))
+        for row, flagged in zip(channels, flat | extreme):
             if row["status"] != ("bad" if flagged else "good"):
                 raise ValueError(f"Unexpected channel status in {path.name}")
             if flagged and row.get("status_description", "") in ("", "n/a"):
