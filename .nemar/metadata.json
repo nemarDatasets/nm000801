@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
-  "description": "Raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 27 participants performing a delayed match-to-sample working memory task, converted to BIDS-NIRS. The dataset contains 78 SNIRF recordings acquired with an OBELAB NIRSIT headset over the forehead, with 204 export channels at 780 and 850 nm and task event markers. It supports study of the temporal dynamics of activity across prefrontal subregions during working memory.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT headset (24 sources, 32 detectors) over the forehead at approximately 8 Hz, at 780 and 850 nm. Participants performed a delayed match-to-sample working memory task. Raw intensity data were converted from CSV exports to SNIRF without resampling, filtering or scaling.",
+  "description": "This dataset provides raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 27 participants performing a delayed match-to-sample working memory task. It is a BIDS-NIRS conversion of a public Mendeley Data release, comprising 78 SNIRF recordings acquired with an OBELAB NIRSIT headset over the forehead. Events and the full optical export (780 and 850 nm) are retained without resampling or filtering.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT headset (24 sources, 32 detectors) at approximately 8 Hz over the forehead during a delayed match-to-sample working memory task. Each recording has 204 export channels at 780 and 850 nm. The conversion kept the intensity samples without resampling, filtering or scaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,6 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
@@ -93,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "61ca190f9a89930ba837280bc751b107cac8c4706e2c2f314f6f17e4e33bf104"
+  "source_hash": "b921459f459d97480666b8d11f6bcbad2d11baa96e69a28d63d443786c1956ac"
 }
