@@ -37,3 +37,7 @@ Mendeley lists 1 for middle fixation, 2 for sample onset, 3 for delay start, 4 f
 ## Ethics
 
 The article’s Methods section states “Participants gave written informed consent and received monetary compensation for participation in the study.” It also states “All experimental procedures were approved by the Institutional Review Board (IRB) at KAIST, Daejeon, Republic of Korea (IRB# KH‐2018‐25).”
+
+## Channel QC
+
+Full-recording signal QC across all 78 SNIRF files identified 70 flat or partial-flat channels (>20% of 1-second windows with zero peak-to-peak amplitude) across 22 runs (`sub-01` run-2; `sub-02` runs 1–3; `sub-03` runs 1–3; `sub-04` runs 1–2; `sub-05` run-2; `sub-06` runs 1–2; `sub-07` run-1; `sub-08` run-1; `sub-09` run-1; `sub-12` run-1; `sub-18` run-2; `sub-19` run-2; `sub-21` run-3; `sub-25` runs 1–2; `sub-26` run-3) and marked them `status="bad"` with `status_description` in their respective `*_channels.tsv` files.
