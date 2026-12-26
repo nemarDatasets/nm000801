@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
-  "description": "This dataset provides raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings acquired with an OBELAB NIRSIT headset while participants performed a delayed match-to-sample working memory task. It contains 78 SNIRF recordings from 27 participants, with continuous-wave amplitude data at 780 and 850 nm across 204 numbered export channels, plus event markers and channel quality flags. The data are a BIDS-NIRS conversion of a public Mendeley Data release and accompany a study of activation dynamics in prefrontal cortex subregions.",
-  "methods_description": "Prefrontal fNIRS was recorded with an OBELAB NIRSIT headset (24 sources, 32 detectors) at approximately 8.14 Hz during a delayed match-to-sample working memory task. Each recording has 204 exported channels with 780 nm and 850 nm continuous-wave amplitude. Intensity samples were retained without resampling or filtering. Channels with more than 20% flat one-second windows were flagged as bad.",
+  "description": "Raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings acquired during a delayed match-to-sample working memory task, converted to BIDS-NIRS from a public Mendeley Data release. The dataset contains 78 SNIRF recordings from 27 participants collected with a forehead-mounted continuous-wave headset (24 sources, 32 detectors, 780 and 850 nm). It supports investigation of the temporal dynamics of activity across prefrontal subregions during working memory.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT headset over the forehead at about 8.14 Hz, with 204 exported channels at two wavelengths (780 and 850 nm) per recording. Participants performed a delayed match-to-sample working memory task, and event markers were converted to BIDS events. Intensity samples were retained without resampling or filtering, and channel quality flags were derived from flat-window and saturation checks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -87,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6cb5a051cef8c13d0c6db554bfb338e94f516f948138b1de5e8cbdce6b83f059"
+  "source_hash": "73b22251187818e1fd2e7ffb84eaeee1b4e5275cf0309e44444cf1c47725c1b9"
 }
