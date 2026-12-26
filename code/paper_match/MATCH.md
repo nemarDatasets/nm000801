@@ -1,11 +1,13 @@
 # Paper/report match of this deposit
 
+This table records the earlier conversion. Its optode counts of 204 describe export indices. The current NIRS sidecars report the physical counts of 24 sources and 32 detectors from the article. Physical channel pairings remain unknown.
+
 - Paper: Jung Han Shin (first author) (2024). Wearable functional near‐infrared spectroscopy for measuring dissociable activation dynamics of prefrontal cortex subregions during working memory. Human Brain Mapping. https://doi.org/10.1002/hbm.26619
 - Association: confirmed (data statement: Mendeley record 10.17632/4p7952v4vc: NIRSIT data of the PFC delayed-match-to-sample study (raw files + preprocessed .mat) / deposit ReferencesAn [...]; N: 26 healthy adults (2 excluded from neural analysis), 3 runs each / deposit 27 sub-* folders, 78 recordings; task: delayed match-to-sample working memory task, 90 trials in three runs / deposit TaskName workingmemory; device: NIRSIT (OBELAB), 24 sources / 32 detectors, 48 main channels, 780/850 nm, ~8 Hz / deposit OBELAB NIRSIT CSV export; 204 channels x 780/850 nm; 8.138 Hz; authors: Jung Han Shin (first author), KAIST / deposit Authors: Junghan Shin).
 - Checked against commit 21e277a1770b of this dataset.
 - Licence of the copy used: creativecommons.org/licenses/by-nc-nd/4.0/ (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
-- Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
+- Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README sections on cohorts and channel encoding).
 
 | fact | deposit value | paper value | verdict | quote | source/page |
 | --- | --- | --- | --- | --- | --- |

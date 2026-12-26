@@ -1,3 +1,7 @@
+1.0.17	2026-12-26
+  - Add a reproducible check of physical optode counts, export indices, wavelengths and missing coordinates across all 78 runs.
+  - Clarify the historical channel comparison, channel status and event timing. Refresh NeuralReport without changing the recordings.
+
 1.0.16	2026-12-26
   - Pin Mendeley Data V1 (10.17632/4p7952v4vc.1) and document raw and analyzed cohorts.
   - Report 24 physical sources and 32 detectors. Identify the 204 export indices as placeholders in the NIRS sidecars and channel and optode tables.

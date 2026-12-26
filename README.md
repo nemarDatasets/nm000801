@@ -20,15 +20,17 @@ Each CSV contains **204 numbered export channels**. Each has one 780 nm and one 
 
 For export channel k, the converter uses k for both SNIRF indices and labels them `S<k>` and `D<k>` in the channel and optode tables. For example, S1_D1 780 identifies the first channel at 780 nm. The 204 entries of each type in the probe and optode tables are placeholders for column order. They do not identify physical optodes. Positions are NaN in SNIRF and n/a in the tables. **Do not use these indices to infer distances, anatomical locations or the paper’s channel subsets.** Distance-dependent processing requires an independently verified layout.
 
+To check this encoding, run `python code/qc/check_export.py` from the dataset root with NumPy, h5py and all SNIRF files available. The script checks the physical counts in the sidecars and compares each row of the channel tables with the corresponding SNIRF measurement and wavelength. It also checks that every probe coordinate is NaN.
+
 ## Conversion and limitations
 
-The paper reports approximately 8 Hz. The exported interval of 0.12288 seconds corresponds to 8.13802 Hz. The conversion retained the intensity samples without resampling, filtering or scaling. Intensity units are unspecified. All runs include zero or negative values, for which log-based optical density is undefined. Channel status does not reproduce the study’s quality exclusions.
+The paper reports approximately 8 Hz. The exported interval of 0.12288 seconds corresponds to 8.13802 Hz. The conversion retained the intensity samples without resampling, filtering or scaling. Intensity units are unspecified. All runs include zero or negative values, for which log-based optical density is undefined. The converter labels a channel bad only if all its samples are NaN. A good label therefore does not guarantee positive intensities or inclusion in the study’s analysis.
 
 The original CSV files, header SNR values, battery and motion columns, and both preprocessed MATLAB files remain upstream. The conversion scripts and historical QC notes are under `code/`. The current QC report is in `derivatives/neuralreport/report.html`.
 
 ## Events
 
-The 76 runs with nonzero markers have 17,232 events in total. Two runs have no nonzero markers. Onsets are in seconds relative to the first sample. Duration is unknown. The `trial_type` column preserves the raw marker code and `value` is the converter’s unit amplitude.
+The 76 runs with nonzero markers have 17,232 events in total. Two runs have no nonzero markers. To obtain the event onset in seconds, the converter subtracts the first SNIRF sample time from the stimulus timestamp. Duration is unknown. The `trial_type` column preserves the raw marker code and `value` is the converter’s unit amplitude.
 
 Mendeley lists 1 for middle fixation, 2 for sample onset, 3 for delay start, 4 for test onset, 5 for decision onset and 6 for decision offset. Codes 7 and 8 occur in the raw files without a definition in the record. The record lists 9 for initial fixation start, but that code does not occur in the raw markers.
 
