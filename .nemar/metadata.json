@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
-  "description": "Wearable high-density prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a delayed match-to-sample working memory task. The data characterize the spatiotemporal dissociation of neural activation across prefrontal cortex subregions, including an early increase in ventral activity after sample stimulus onset. This copy is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
-  "methods_description": "Recordings were acquired with an OBELAB NIRSIT continuous-wave fNIRS system (780 and 850 nm, about 8.14 Hz sampling) over the frontal lobe during a delayed match-to-sample working memory task. Raw light-intensity tables were converted to SNIRF 1.1 with event markers as stimulus groups.",
+  "description": "Raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 27 participants performing a delayed match-to-sample working memory task, converted to BIDS-NIRS. The dataset contains 78 SNIRF recordings acquired with an OBELAB NIRSIT headset over the forehead, with 204 export channels at 780 and 850 nm and task event markers. It supports study of the temporal dynamics of activity across prefrontal subregions during working memory.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT headset (24 sources, 32 detectors) over the forehead at approximately 8 Hz, at 780 and 850 nm. Participants performed a delayed match-to-sample working memory task. Raw intensity data were converted from CSV exports to SNIRF without resampling, filtering or scaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,10 +28,13 @@
       "term": "delayed match-to-sample"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "wearable neuroimaging"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -54,6 +57,11 @@
       "identifier": "https://nemar.org/dataset/nm000801",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17632/4p7952v4vc.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -72,7 +80,7 @@
     "nirs"
   ],
   "sizes": [
-    "4.47 GB (237 files)"
+    "2.52 GB (157 files)"
   ],
   "formats": [
     ".html",
@@ -85,5 +93,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "12f645692caf5ac2b53bb8ba76f130a42c0f0e000e90db5a238b46e4c37b796f"
+  "source_hash": "61ca190f9a89930ba837280bc751b107cac8c4706e2c2f314f6f17e4e33bf104"
 }
