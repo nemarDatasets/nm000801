@@ -18,11 +18,28 @@ def check_run(path):
     if (metadata["NIRSSourceOptodeCount"], metadata["NIRSDetectorOptodeCount"]) != (24, 32):
         raise ValueError(f"Unexpected physical counts in {path.stem}")
     channels = table(path.with_name(path.name.replace("_nirs.snirf", "_channels.tsv")))
+    optodes = table(path.parent / f"{path.parent.parent.name}_optodes.tsv")
+    expected = {(kind, f"{prefix}{k}") for kind, prefix in
+                (("source", "S"), ("detector", "D")) for k in range(1, 205)}
+    if len(optodes) != 408 or {(r["type"], r["name"]) for r in optodes} != expected:
+        raise ValueError(f"Unexpected placeholder labels in {path.name}")
+    for row in optodes:
+        if any(row[key] != "n/a" for key in ("x", "y", "z", "template_x", "template_y", "template_z")):
+            raise ValueError(f"Unexpected optode coordinates in {path.name}")
     with h5py.File(path, "r") as recording:
         probe = recording["nirs/probe"]
         data = recording["nirs/data1"]
         if not (len(channels) == metadata["NIRSChannelCount"] == data["dataTimeSeries"].shape[1] == 408):
             raise ValueError(f"Incorrect number of amplitude series in {path.name}")
+        samples = data["dataTimeSeries"][:]
+        width = round(metadata["SamplingFrequency"])
+        windows = samples[:len(samples) // width * width].reshape(-1, width, len(channels))
+        flat = (np.ptp(windows, axis=1) == 0).mean(axis=0) > 0.20
+        for row, flagged in zip(channels, flat):
+            if row["status"] != ("bad" if flagged else "good"):
+                raise ValueError(f"Unexpected channel status in {path.name}")
+            if flagged and row.get("status_description", "") in ("", "n/a"):
+                raise ValueError(f"Missing reason for bad channel in {path.name}")
         for kind in ("source", "detector"):
             positions = probe[kind + "Pos3D"][:]
             if positions.shape != (204, 3) or not np.isnan(positions).all():

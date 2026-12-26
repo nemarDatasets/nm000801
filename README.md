@@ -1,6 +1,6 @@
 # Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory
 
-This BIDS-NIRS conversion contains raw prefrontal fNIRS intensities from 27 participants performing a delayed match-to-sample working memory task. The 78 SNIRF recordings include participants excluded from the published analysis.
+This BIDS-NIRS conversion contains raw prefrontal fNIRS intensities during a delayed match-to-sample working memory task. The 78 SNIRF recordings cover all 27 raw participants. The published neural analysis included 24. The headset had 24 physical sources and 32 detectors. The 204 numbered pairs in each export preserve column order and cannot locate those optodes.
 
 ## Source
 
@@ -20,11 +20,11 @@ Each CSV contains **204 numbered export channels**. Each has one 780 nm and one 
 
 For export channel k, the converter uses k for both SNIRF indices and labels them `S<k>` and `D<k>` in the channel and optode tables. For example, S1_D1 780 identifies the first channel at 780 nm. The 204 entries of each type in the probe and optode tables are placeholders for column order. They do not identify physical optodes. Positions are NaN in SNIRF and n/a in the tables. **Do not use these indices to infer distances, anatomical locations or the paper’s channel subsets.** Distance-dependent processing requires an independently verified layout.
 
-To check this encoding, run `python code/qc/check_export.py` from the dataset root with NumPy, h5py and all SNIRF files available. The script checks the physical counts in the sidecars and compares each row of the channel tables with the corresponding SNIRF measurement and wavelength. It also checks that every probe coordinate is NaN.
+To check this encoding, run `python code/qc/check_export.py` from the dataset root with NumPy, h5py and all SNIRF files available. The script checks the physical counts in the sidecars and compares each row of the channel tables with the corresponding SNIRF measurement and wavelength. It also checks the placeholder labels and missing coordinates in the optode tables, the NaN probe coordinates in SNIRF and the channel quality flags described below.
 
 ## Conversion and limitations
 
-The paper reports approximately 8 Hz. The exported interval of 0.12288 seconds corresponds to 8.13802 Hz (8.14 Hz rounded to two decimals). The conversion retained the intensity samples without resampling, filtering or scaling. Intensity units are unspecified. All runs include zero or negative values, for which log-based optical density is undefined. The converter labels a channel bad only if all its samples are NaN. A good label therefore does not guarantee positive intensities or inclusion in the study’s analysis.
+The paper reports approximately 8 Hz. The exported interval of 0.12288 seconds corresponds to 8.13802 Hz (8.14 Hz rounded to two decimals). The conversion retained the intensity samples without resampling, filtering or scaling. Intensity units are unspecified. All runs include zero or negative values, for which log-based optical density is undefined. See Channel QC below for how to interpret the status column.
 
 The original CSV files, header SNR values, battery and motion columns, and both preprocessed MATLAB files remain upstream. The conversion scripts and historical QC notes are under `code/`. The current QC report is in `derivatives/neuralreport/report.html`.
 
@@ -40,4 +40,6 @@ The article’s Methods section states “Participants gave written informed con
 
 ## Channel QC
 
-Full-recording signal QC across all 78 SNIRF files identified 70 flat or partial-flat channels (>20% of 1-second windows with zero peak-to-peak amplitude) across 22 runs (`sub-01` run-2; `sub-02` runs 1–3; `sub-03` runs 1–3; `sub-04` runs 1–2; `sub-05` run-2; `sub-06` runs 1–2; `sub-07` run-1; `sub-08` run-1; `sub-09` run-1; `sub-12` run-1; `sub-18` run-2; `sub-19` run-2; `sub-21` run-3; `sub-25` runs 1–2; `sub-26` run-3) and marked them `status="bad"` with `status_description` in their respective `*_channels.tsv` files.
+The original converter flagged only channels containing entirely NaN samples. A subsequent check divided each amplitude time series into consecutive eight-sample windows (about one second at 8.13802 Hz), ignoring any incomplete final window. A window was flat if its maximum and minimum were equal.
+
+In the current `*_channels.tsv` tables, 70 amplitude time series across 22 runs have `status` set to `bad` because more than 20% of their windows were flat. Each flagged row gives the reason in `status_description`. The samples remain in the SNIRF files. A `good` label does not guarantee positive intensities or indicate that the authors used the channel in their analysis.

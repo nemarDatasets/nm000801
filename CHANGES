@@ -1,3 +1,7 @@
+1.0.19	2026-12-26
+  - Summarize the 27 raw participants, 24 analyzed participants and physical versus placeholder optode counts in the README.
+  - Document the current channel flags and extend code/qc/check_export.py to verify optode tables and flat windows against all 78 recordings.
+
 1.0.18	2026-12-26
   - Clarify sampling precision and historical references to external source files.
   - Replace the internal census with a portable list of conversion inputs and move historical review artifacts out of the release. Keep the converter and QC scripts.
