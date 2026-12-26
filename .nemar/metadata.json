@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
-  "description": "This dataset provides raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 27 participants performing a delayed match-to-sample working memory task. Data were acquired with an OBELAB NIRSIT headset (24 sources, 32 detectors) over the forehead at about 8 Hz and converted to BIDS-NIRS from a public Mendeley Data release. The 78 SNIRF recordings include participants excluded from the published analysis. Note that the Mendeley record describes 27 participants with three exclusions, whereas the associated article reports 26 participants with two exclusions; both leave 24 analyzed, and the sources do not explain the discrepancy. The dataset supports investigation of temporal dynamics of activity across prefrontal subregions.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT headset (24 sources, 32 detectors) over the forehead at 780 and 850 nm, with 204 exported channels at roughly 8.14 Hz. Participants performed a delayed match-to-sample working memory task, and event markers were converted to BIDS events. Intensities were kept without resampling, filtering, or scaling.",
+  "description": "This dataset provides raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings acquired with an OBELAB NIRSIT headset while participants performed a delayed match-to-sample working memory task. It contains 78 SNIRF recordings from 27 participants, with continuous-wave amplitude data at 780 and 850 nm across 204 numbered export channels, plus event markers and channel quality flags. The data are a BIDS-NIRS conversion of a public Mendeley Data release and accompany a study of activation dynamics in prefrontal cortex subregions.",
+  "methods_description": "Prefrontal fNIRS was recorded with an OBELAB NIRSIT headset (24 sources, 32 detectors) at approximately 8.14 Hz during a delayed match-to-sample working memory task. Each recording has 204 exported channels with 780 nm and 850 nm continuous-wave amplitude. Intensity samples were retained without resampling or filtering. Channels with more than 20% flat one-second windows were flagged as bad.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,9 +25,7 @@
       "term": "delayed match-to-sample"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "BIDS-NIRS"
@@ -89,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "fa3aaa7bd4ff8706b9d4f8d1065df1a8973d26e0d1c1b446393a296609e3e3cc"
+  "source_hash": "6cb5a051cef8c13d0c6db554bfb338e94f516f948138b1de5e8cbdce6b83f059"
 }
