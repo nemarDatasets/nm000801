@@ -42,13 +42,13 @@ The article’s Methods section states “Participants gave written informed con
 
 The original converter flagged only channels containing entirely NaN samples. A subsequent check divided each amplitude time series into consecutive eight-sample windows (about one second at 8.13802 Hz), ignoring any incomplete final window. A window was flat if its maximum and minimum were equal.
 
-In the current `*_channels.tsv` tables, 70 amplitude time series across 22 runs have `status` set to `bad` because more than 20% of their windows were flat. Three additional series in two other runs spend at least half their samples at their observed minimum or maximum, suggesting possible saturation. These two checks flag 73 series across 24 runs. A third check, described below, flags 123 more, for a total of 196 bad series across 51 runs. Each flagged row gives the reason in `status_description`. The samples remain in the SNIRF files. A `good` label does not guarantee positive intensities or indicate that the authors used the channel in their analysis.
+In the current `*_channels.tsv` tables, 70 amplitude time series across 22 runs have `status` set to `bad` because more than 20% of their windows were flat. Three additional series in two other runs spend at least half their samples at their observed minimum or maximum, suggesting possible saturation. These two checks flag 73 series across 24 runs. Three more checks, described below, flag 123, 162 and 6 more, for a total of 364 bad series across 73 runs. Each flagged row gives the reason in `status_description`. The samples remain in the SNIRF files. A `good` label does not guarantee positive intensities or indicate that the authors used the channel in their analysis.
 
 ### Same signal at both wavelengths
 
 In some export channels, the 780 nm and 850 nm series hold the same values. The third check compares the two series of each export channel sample by sample. If at least 99% of the samples are identical, both series are marked `bad`. This applies to 87 of the 15,912 channel pairs (204 in each of 78 runs). In 17 of them, all samples are identical. Of the 174 series in these pairs, 51 were already marked `bad` by the first two checks and keep that reason. The other 123 are in 37 runs, and their `status_description` gives the share of identical samples.
 
-In another 109 pairs in 61 runs, at least 50% but less than 99% of the samples are identical. They keep the status `good` and are listed below. **Check these pairs before computing HbO and HbR**, because the calculation needs independent measurements at two wavelengths. In about 90% of all pairs, fewer than 1% of the samples are identical.
+In another 109 pairs in 61 runs, at least 50% but less than 99% of the samples are identical. This alone is no reason to mark them, and they are listed below. In 5 of these pairs, one or both series are marked `bad` because they hold no usable light (see the next section); the others are `good`. **Check these pairs before computing HbO and HbR**, because the calculation needs independent measurements at two wavelengths. In about 90% of all pairs, fewer than 1% of the samples are identical.
 
 The cause is not known. The original CSV files were not compared again for this check. No samples were changed.
 
@@ -80,3 +80,27 @@ The cause is not known. The original CSV files were not compared again for this 
 | sub-25 | run 1: 1; run 2: 45, 197; run 3: 79, 199 |
 | sub-26 | run 1: 52, 53; run 2: 45; run 3: 80, 201 |
 | sub-27 | run 1: 4, 45; run 2: 13, 45; run 3: 13 |
+
+### No usable light
+
+The fourth check counts samples that are zero or negative, for which no logarithm can be taken. In 231 series across 62 runs, this holds for at least half of the samples. They are marked `bad`; 69 of them were marked by the earlier checks and keep that reason, and 162 are new.
+
+The fifth check looks for dark channels. The typical light of a run is the median over its 408 series of each series' median. A series is dark if its mean is below 1% of the typical light in at least half of the windows of one second. It is marked `bad` if, in addition, no heartbeat is visible in its spectrum, that is, no peak at least twice as high as its surroundings at the pulse frequency common to the run (0.8 to 2 Hz, segments of 25 seconds). This test is used only in runs where at least 80% of the series with normal light show a heartbeat, which is the case in 11 of the 78 runs. It marks 6 series: S38_D38 780, S121_D121 850, S144_D144 780 and S157_D157 850 in sub-06, run 2, and S200_D200 at both wavelengths in sub-14, run 3.
+
+Another 79 series are dark but still marked `good`, because the test does not work in their run or a heartbeat is visible. **Check them before computing HbO and HbR.**
+
+| Participant | Dark series by run |
+| --- | --- |
+| sub-02 | run 1: S121_D121 850, S145_D145 780, S145_D145 850, S146_D146 780; run 3: S9_D9 780, S9_D9 850, S40_D40 850, S198_D198 780 |
+| sub-03 | run 1: S10_D10 780, S39_D39 780, S39_D39 850, S71_D71 780, S117_D117 780, S117_D117 850, S122_D122 780, S144_D144 850, S180_D180 780; run 2: S9_D9 780, S9_D9 850, S117_D117 780, S117_D117 850, S146_D146 850; run 3: S9_D9 780, S9_D9 850, S143_D143 780, S143_D143 850, S145_D145 780 |
+| sub-04 | run 1: S204_D204 780; run 2: S9_D9 780; run 3: S40_D40 850, S155_D155 780 |
+| sub-06 | run 1: S34_D34 780, S102_D102 780, S106_D106 780, S106_D106 850, S155_D155 780, S201_D201 780; run 2: S179_D179 780 |
+| sub-08 | run 3: S121_D121 850 |
+| sub-11 | run 2: S200_D200 780, S200_D200 850 |
+| sub-12 | run 1: S40_D40 780, S40_D40 850, S202_D202 780; run 2: S40_D40 850, S202_D202 780; run 3: S146_D146 780 |
+| sub-14 | run 1: S157_D157 850; run 3: S121_D121 850 |
+| sub-19 | run 2: S157_D157 850 |
+| sub-21 | run 1: S40_D40 780, S198_D198 780, S198_D198 850; run 3: S40_D40 780 |
+| sub-22 | run 1: S179_D179 850; run 2: S35_D35 780, S144_D144 780, S155_D155 780, S180_D180 780, S180_D180 850; run 3: S35_D35 780, S144_D144 780, S178_D178 780 |
+| sub-25 | run 1: S6_D6 850, S10_D10 780, S10_D10 850, S71_D71 780, S146_D146 780, S146_D146 850, S158_D158 780, S158_D158 850; run 2: S117_D117 780, S121_D121 850, S145_D145 780, S145_D145 850, S146_D146 780, S146_D146 850, S158_D158 850 |
+| sub-27 | run 2: S204_D204 780 |

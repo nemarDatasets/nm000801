@@ -399,8 +399,8 @@ S199_D199 780	NIRSCWAMPLITUDE	S199	D199	780.0	n/a	bad	Export channel 199. Source
 S199_D199 850	NIRSCWAMPLITUDE	S199	D199	850.0	n/a	bad	Export channel 199. Source and detector labels are placeholders only.	Partial-flat signal (96.0% of 1s windows with ptp=0)
 S200_D200 780	NIRSCWAMPLITUDE	S200	D200	780.0	n/a	good	Export channel 200. Source and detector labels are placeholders only.	n/a
 S200_D200 850	NIRSCWAMPLITUDE	S200	D200	850.0	n/a	good	Export channel 200. Source and detector labels are placeholders only.	n/a
-S201_D201 780	NIRSCWAMPLITUDE	S201	D201	780.0	n/a	good	Export channel 201. Source and detector labels are placeholders only.	n/a
-S201_D201 850	NIRSCWAMPLITUDE	S201	D201	850.0	n/a	good	Export channel 201. Source and detector labels are placeholders only.	n/a
+S201_D201 780	NIRSCWAMPLITUDE	S201	D201	780.0	n/a	bad	Export channel 201. Source and detector labels are placeholders only.	No usable light: zero or negative in 58.0% of the samples
+S201_D201 850	NIRSCWAMPLITUDE	S201	D201	850.0	n/a	bad	Export channel 201. Source and detector labels are placeholders only.	No usable light: zero or negative in 54.9% of the samples
 S202_D202 780	NIRSCWAMPLITUDE	S202	D202	780.0	n/a	good	Export channel 202. Source and detector labels are placeholders only.	n/a
 S202_D202 850	NIRSCWAMPLITUDE	S202	D202	850.0	n/a	good	Export channel 202. Source and detector labels are placeholders only.	n/a
 S203_D203 780	NIRSCWAMPLITUDE	S203	D203	780.0	n/a	good	Export channel 203. Source and detector labels are placeholders only.	n/a

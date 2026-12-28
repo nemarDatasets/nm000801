@@ -67,8 +67,8 @@ S33_D33 780	NIRSCWAMPLITUDE	S33	D33	780.0	n/a	good	Export channel 33. Source and
 S33_D33 850	NIRSCWAMPLITUDE	S33	D33	850.0	n/a	good	Export channel 33. Source and detector labels are placeholders only.	n/a
 S34_D34 780	NIRSCWAMPLITUDE	S34	D34	780.0	n/a	good	Export channel 34. Source and detector labels are placeholders only.	n/a
 S34_D34 850	NIRSCWAMPLITUDE	S34	D34	850.0	n/a	good	Export channel 34. Source and detector labels are placeholders only.	n/a
-S35_D35 780	NIRSCWAMPLITUDE	S35	D35	780.0	n/a	good	Export channel 35. Source and detector labels are placeholders only.	n/a
-S35_D35 850	NIRSCWAMPLITUDE	S35	D35	850.0	n/a	good	Export channel 35. Source and detector labels are placeholders only.	n/a
+S35_D35 780	NIRSCWAMPLITUDE	S35	D35	780.0	n/a	bad	Export channel 35. Source and detector labels are placeholders only.	No usable light: zero or negative in 87.5% of the samples
+S35_D35 850	NIRSCWAMPLITUDE	S35	D35	850.0	n/a	bad	Export channel 35. Source and detector labels are placeholders only.	No usable light: zero or negative in 98.7% of the samples
 S36_D36 780	NIRSCWAMPLITUDE	S36	D36	780.0	n/a	good	Export channel 36. Source and detector labels are placeholders only.	n/a
 S36_D36 850	NIRSCWAMPLITUDE	S36	D36	850.0	n/a	good	Export channel 36. Source and detector labels are placeholders only.	n/a
 S37_D37 780	NIRSCWAMPLITUDE	S37	D37	780.0	n/a	good	Export channel 37. Source and detector labels are placeholders only.	n/a
@@ -77,8 +77,8 @@ S38_D38 780	NIRSCWAMPLITUDE	S38	D38	780.0	n/a	good	Export channel 38. Source and
 S38_D38 850	NIRSCWAMPLITUDE	S38	D38	850.0	n/a	good	Export channel 38. Source and detector labels are placeholders only.	n/a
 S39_D39 780	NIRSCWAMPLITUDE	S39	D39	780.0	n/a	good	Export channel 39. Source and detector labels are placeholders only.	n/a
 S39_D39 850	NIRSCWAMPLITUDE	S39	D39	850.0	n/a	good	Export channel 39. Source and detector labels are placeholders only.	n/a
-S40_D40 780	NIRSCWAMPLITUDE	S40	D40	780.0	n/a	good	Export channel 40. Source and detector labels are placeholders only.	n/a
-S40_D40 850	NIRSCWAMPLITUDE	S40	D40	850.0	n/a	good	Export channel 40. Source and detector labels are placeholders only.	n/a
+S40_D40 780	NIRSCWAMPLITUDE	S40	D40	780.0	n/a	bad	Export channel 40. Source and detector labels are placeholders only.	No usable light: zero or negative in 55.1% of the samples
+S40_D40 850	NIRSCWAMPLITUDE	S40	D40	850.0	n/a	bad	Export channel 40. Source and detector labels are placeholders only.	No usable light: zero or negative in 55.3% of the samples
 S41_D41 780	NIRSCWAMPLITUDE	S41	D41	780.0	n/a	good	Export channel 41. Source and detector labels are placeholders only.	n/a
 S41_D41 850	NIRSCWAMPLITUDE	S41	D41	850.0	n/a	good	Export channel 41. Source and detector labels are placeholders only.	n/a
 S42_D42 780	NIRSCWAMPLITUDE	S42	D42	780.0	n/a	good	Export channel 42. Source and detector labels are placeholders only.	n/a
@@ -240,7 +240,7 @@ S119_D119 850	NIRSCWAMPLITUDE	S119	D119	850.0	n/a	good	Export channel 119. Sourc
 S120_D120 780	NIRSCWAMPLITUDE	S120	D120	780.0	n/a	good	Export channel 120. Source and detector labels are placeholders only.	n/a
 S120_D120 850	NIRSCWAMPLITUDE	S120	D120	850.0	n/a	good	Export channel 120. Source and detector labels are placeholders only.	n/a
 S121_D121 780	NIRSCWAMPLITUDE	S121	D121	780.0	n/a	good	Export channel 121. Source and detector labels are placeholders only.	n/a
-S121_D121 850	NIRSCWAMPLITUDE	S121	D121	850.0	n/a	good	Export channel 121. Source and detector labels are placeholders only.	n/a
+S121_D121 850	NIRSCWAMPLITUDE	S121	D121	850.0	n/a	bad	Export channel 121. Source and detector labels are placeholders only.	No usable light: zero or negative in 100.0% of the samples
 S122_D122 780	NIRSCWAMPLITUDE	S122	D122	780.0	n/a	good	Export channel 122. Source and detector labels are placeholders only.	n/a
 S122_D122 850	NIRSCWAMPLITUDE	S122	D122	850.0	n/a	good	Export channel 122. Source and detector labels are placeholders only.	n/a
 S123_D123 780	NIRSCWAMPLITUDE	S123	D123	780.0	n/a	good	Export channel 123. Source and detector labels are placeholders only.	n/a
@@ -285,8 +285,8 @@ S142_D142 780	NIRSCWAMPLITUDE	S142	D142	780.0	n/a	good	Export channel 142. Sourc
 S142_D142 850	NIRSCWAMPLITUDE	S142	D142	850.0	n/a	good	Export channel 142. Source and detector labels are placeholders only.	n/a
 S143_D143 780	NIRSCWAMPLITUDE	S143	D143	780.0	n/a	good	Export channel 143. Source and detector labels are placeholders only.	n/a
 S143_D143 850	NIRSCWAMPLITUDE	S143	D143	850.0	n/a	good	Export channel 143. Source and detector labels are placeholders only.	n/a
-S144_D144 780	NIRSCWAMPLITUDE	S144	D144	780.0	n/a	good	Export channel 144. Source and detector labels are placeholders only.	n/a
-S144_D144 850	NIRSCWAMPLITUDE	S144	D144	850.0	n/a	good	Export channel 144. Source and detector labels are placeholders only.	n/a
+S144_D144 780	NIRSCWAMPLITUDE	S144	D144	780.0	n/a	bad	Export channel 144. Source and detector labels are placeholders only.	No usable light: zero or negative in 80.0% of the samples
+S144_D144 850	NIRSCWAMPLITUDE	S144	D144	850.0	n/a	bad	Export channel 144. Source and detector labels are placeholders only.	No usable light: zero or negative in 78.3% of the samples
 S145_D145 780	NIRSCWAMPLITUDE	S145	D145	780.0	n/a	good	Export channel 145. Source and detector labels are placeholders only.	n/a
 S145_D145 850	NIRSCWAMPLITUDE	S145	D145	850.0	n/a	good	Export channel 145. Source and detector labels are placeholders only.	n/a
 S146_D146 780	NIRSCWAMPLITUDE	S146	D146	780.0	n/a	good	Export channel 146. Source and detector labels are placeholders only.	n/a
@@ -356,9 +356,9 @@ S177_D177 850	NIRSCWAMPLITUDE	S177	D177	850.0	n/a	good	Export channel 177. Sourc
 S178_D178 780	NIRSCWAMPLITUDE	S178	D178	780.0	n/a	good	Export channel 178. Source and detector labels are placeholders only.	n/a
 S178_D178 850	NIRSCWAMPLITUDE	S178	D178	850.0	n/a	good	Export channel 178. Source and detector labels are placeholders only.	n/a
 S179_D179 780	NIRSCWAMPLITUDE	S179	D179	780.0	n/a	good	Export channel 179. Source and detector labels are placeholders only.	n/a
-S179_D179 850	NIRSCWAMPLITUDE	S179	D179	850.0	n/a	good	Export channel 179. Source and detector labels are placeholders only.	n/a
-S180_D180 780	NIRSCWAMPLITUDE	S180	D180	780.0	n/a	good	Export channel 180. Source and detector labels are placeholders only.	n/a
-S180_D180 850	NIRSCWAMPLITUDE	S180	D180	850.0	n/a	good	Export channel 180. Source and detector labels are placeholders only.	n/a
+S179_D179 850	NIRSCWAMPLITUDE	S179	D179	850.0	n/a	bad	Export channel 179. Source and detector labels are placeholders only.	No usable light: zero or negative in 96.3% of the samples
+S180_D180 780	NIRSCWAMPLITUDE	S180	D180	780.0	n/a	bad	Export channel 180. Source and detector labels are placeholders only.	No usable light: zero or negative in 73.0% of the samples
+S180_D180 850	NIRSCWAMPLITUDE	S180	D180	850.0	n/a	bad	Export channel 180. Source and detector labels are placeholders only.	No usable light: zero or negative in 64.7% of the samples
 S181_D181 780	NIRSCWAMPLITUDE	S181	D181	780.0	n/a	good	Export channel 181. Source and detector labels are placeholders only.	n/a
 S181_D181 850	NIRSCWAMPLITUDE	S181	D181	850.0	n/a	good	Export channel 181. Source and detector labels are placeholders only.	n/a
 S182_D182 780	NIRSCWAMPLITUDE	S182	D182	780.0	n/a	good	Export channel 182. Source and detector labels are placeholders only.	n/a
@@ -403,7 +403,7 @@ S201_D201 780	NIRSCWAMPLITUDE	S201	D201	780.0	n/a	good	Export channel 201. Sourc
 S201_D201 850	NIRSCWAMPLITUDE	S201	D201	850.0	n/a	good	Export channel 201. Source and detector labels are placeholders only.	n/a
 S202_D202 780	NIRSCWAMPLITUDE	S202	D202	780.0	n/a	good	Export channel 202. Source and detector labels are placeholders only.	n/a
 S202_D202 850	NIRSCWAMPLITUDE	S202	D202	850.0	n/a	good	Export channel 202. Source and detector labels are placeholders only.	n/a
-S203_D203 780	NIRSCWAMPLITUDE	S203	D203	780.0	n/a	good	Export channel 203. Source and detector labels are placeholders only.	n/a
+S203_D203 780	NIRSCWAMPLITUDE	S203	D203	780.0	n/a	bad	Export channel 203. Source and detector labels are placeholders only.	No usable light: zero or negative in 57.4% of the samples
 S203_D203 850	NIRSCWAMPLITUDE	S203	D203	850.0	n/a	good	Export channel 203. Source and detector labels are placeholders only.	n/a
-S204_D204 780	NIRSCWAMPLITUDE	S204	D204	780.0	n/a	good	Export channel 204. Source and detector labels are placeholders only.	n/a
+S204_D204 780	NIRSCWAMPLITUDE	S204	D204	780.0	n/a	bad	Export channel 204. Source and detector labels are placeholders only.	No usable light: zero or negative in 100.0% of the samples
 S204_D204 850	NIRSCWAMPLITUDE	S204	D204	850.0	n/a	good	Export channel 204. Source and detector labels are placeholders only.	n/a

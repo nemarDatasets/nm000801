@@ -12,6 +12,33 @@ def table(path):
         return list(csv.DictReader(stream, delimiter="\t"))
 
 
+def dark_without_heartbeat(samples, rate):
+    """Series below 1% of the run's typical light for half of the time, without a peak at the pulse frequency."""
+    width = round(rate)
+    level = np.median(samples, axis=0)
+    typical = np.median(level)
+    windows = samples[:len(samples) // width * width].reshape(-1, width, samples.shape[1])
+    mean = windows.mean(axis=1)
+    dark = (mean < 0.01 * typical).mean(axis=0) >= 0.5
+    ceiling = ((windows.std(axis=1) < 1e-4 * np.abs(mean)) & (mean > typical)).mean(axis=0)
+    constant = (np.ptp(windows, axis=1) == 0).mean(axis=0)
+    size = round(25.17 * rate)
+    taper = np.hanning(size)[:, None]
+    segments = (samples[i:i + size] for i in range(0, len(samples) - size, size // 2))
+    power = np.median([np.abs(np.fft.rfft((s - s.mean(axis=0)) * taper, axis=0)) ** 2 for s in segments], axis=0)
+    frequency = np.fft.rfftfreq(size, 1 / rate)
+    band = np.flatnonzero((frequency >= 0.8) & (frequency <= 2.0))
+    with np.errstate(divide="ignore", invalid="ignore"):
+        peaks = np.nan_to_num([power[k - 1:k + 2].max(axis=0) / np.sqrt(
+            np.median(power[k - 9:k - 4], axis=0) * np.median(power[k + 5:k + 10], axis=0)) for k in band],
+            nan=0.0, posinf=0.0)
+    peak = peaks[np.median(peaks, axis=1).argmax()]
+    normal = (level > 0.05 * typical) & (ceiling < 0.1) & (constant < 0.5)
+    if (peak[normal] > 2).mean() < 0.8:
+        return np.zeros(len(level), dtype=bool)
+    return dark & (peak <= 2)
+
+
 def check_run(path):
     metadata = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))
     # Physical counts from Shin et al., Methods, DOI 10.1002/hbm.26619.
@@ -40,7 +67,10 @@ def check_run(path):
                                   ((samples == low).mean(axis=0) >= 0.5))
         # Columns alternate 780 and 850 nm; flag both when at least 99% of their samples are identical.
         same = np.repeat((samples[:, 0::2] == samples[:, 1::2]).mean(axis=0) >= 0.99, 2)
-        for row, flagged in zip(channels, flat | extreme | same):
+        no_light = (samples <= 0).mean(axis=0) >= 0.5
+        rate = 1 / np.median(np.diff(data["time"][:].ravel()))
+        dark = dark_without_heartbeat(samples.astype(float), rate)
+        for row, flagged in zip(channels, flat | extreme | same | no_light | dark):
             if row["status"] != ("bad" if flagged else "good"):
                 raise ValueError(f"Unexpected channel status in {path.name}")
             if flagged and row.get("status_description", "") in ("", "n/a"):
