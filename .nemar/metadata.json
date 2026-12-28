@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
-  "description": "This dataset provides raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings acquired during a delayed match-to-sample working memory task, converted to BIDS-NIRS from a public Mendeley Data release. It contains 78 SNIRF recordings from 27 participants, acquired with an OBELAB NIRSIT headset with 24 sources and 32 detectors over the forehead. Channel-level quality flags and event markers are included. The export channel indices are placeholders and do not encode physical optode geometry.",
-  "methods_description": "Continuous-wave fNIRS was recorded over the forehead with an OBELAB NIRSIT headset (24 sources, 32 detectors, 780 and 850 nm, about 8.14 Hz) during a delayed match-to-sample working memory task. Each export contains 204 numbered channels. The conversion retained intensity samples without resampling or filtering. Channel quality flags mark windows of flat signal, possible saturation, and identical signals at both wavelengths.",
+  "description": "This dataset is a BIDS-NIRS conversion of raw prefrontal fNIRS recordings collected during a delayed match-to-sample working memory task. It contains 78 SNIRF recordings from 27 participants, acquired with an OBELAB NIRSIT headset (24 sources, 32 detectors) at about 8 Hz. Channel-level quality flags, event markers, and documented limitations of the optode and channel encoding are provided.",
+  "methods_description": "Continuous-wave fNIRS was recorded over the forehead with an OBELAB NIRSIT headset (24 sources, 32 detectors) at 780 and 850 nm, about 8.14 Hz, during a delayed match-to-sample working memory task. Raw CSV exports with 204 numbered channels were converted to SNIRF without resampling or filtering. Channel quality was assessed from flat windows, saturation, and identical signals at both wavelengths.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,18 +17,20 @@
       "term": "working memory"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "delayed match-to-sample"
     },
     {
       "term": "BIDS-NIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -87,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d3116e8252f0074060ca7f505794148666eadfdba04a6d6b82b62f4085a3a7f9"
+  "source_hash": "03c908711cf346f70f28dd77eedee9ead037ae61f05c385997b3e573c85c0445"
 }
