@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
-  "description": "This dataset is a BIDS-NIRS conversion of raw prefrontal fNIRS recordings collected during a delayed match-to-sample working memory task. It contains 78 SNIRF recordings from 27 participants, acquired with an OBELAB NIRSIT headset (24 sources, 32 detectors) at about 8 Hz. Channel-level quality flags, event markers, and documented limitations of the optode and channel encoding are provided.",
-  "methods_description": "Continuous-wave fNIRS was recorded over the forehead with an OBELAB NIRSIT headset (24 sources, 32 detectors) at 780 and 850 nm, about 8.14 Hz, during a delayed match-to-sample working memory task. Raw CSV exports with 204 numbered channels were converted to SNIRF without resampling or filtering. Channel quality was assessed from flat windows, saturation, and identical signals at both wavelengths.",
+  "description": "Raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings from a delayed match-to-sample working memory task, converted to BIDS-NIRS from a public Mendeley Data release. The 78 SNIRF recordings cover 27 participants and were acquired with a wearable OBELAB NIRSIT headset (24 sources, 32 detectors) over the forehead. The dataset includes event markers, channel-level quality flags, and documentation of the limitations of the channel encoding.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT headset (24 sources, 32 detectors) at about 8.14 Hz, at 780 and 850 nm, with 204 exported channels per recording. Participants performed a delayed match-to-sample working memory task. Raw intensities were converted to SNIRF without resampling or filtering, and channel quality flags were added.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,12 +22,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "delayed match-to-sample"
     },
     {
-      "term": "delayed match-to-sample"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "BIDS-NIRS"
@@ -89,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "03c908711cf346f70f28dd77eedee9ead037ae61f05c385997b3e573c85c0445"
+  "source_hash": "5edf1307bc575919b91124296d7564b3d5beb9efb5779b6e46657f739f4c6d68"
 }
