@@ -1,5 +1,5 @@
 1.0.20	2026-12-26
-  - Mark 168 more amplitude series bad: 162 are zero or negative in at least half of their samples, 6 are dark without a visible heartbeat. README.md explains both rules and lists 79 more dark series to check; code/qc/check_export.py applies them. No samples changed.
+  - Mark 179 more amplitude series bad: 162 are zero or negative in at least half of their samples, 17 are dark without a visible heartbeat. README.md explains the rules and lists 68 more dark series to check; code/qc/check_export.py applies them. No samples changed.
   - Mark 123 more amplitude series in 37 runs bad because at least 99% of their samples are identical at 780 and 850 nm. README.md gives the rule and lists 109 further pairs to check; code/qc/check_export.py applies it. No samples changed.
   - Mark three additional amplitude series bad for possible saturation. Document the criterion and extend the channel check. No samples changed.
 

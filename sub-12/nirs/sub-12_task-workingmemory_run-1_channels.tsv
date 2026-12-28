@@ -401,7 +401,7 @@ S200_D200 780	NIRSCWAMPLITUDE	S200	D200	780.0	n/a	bad	Export channel 200. Source
 S200_D200 850	NIRSCWAMPLITUDE	S200	D200	850.0	n/a	bad	Export channel 200. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (99.95% of samples identical)
 S201_D201 780	NIRSCWAMPLITUDE	S201	D201	780.0	n/a	bad	Export channel 201. Source and detector labels are placeholders only.	Partial-flat signal (35.7% of 1s windows with ptp=0)
 S201_D201 850	NIRSCWAMPLITUDE	S201	D201	850.0	n/a	bad	Export channel 201. Source and detector labels are placeholders only.	Partial-flat signal (35.5% of 1s windows with ptp=0)
-S202_D202 780	NIRSCWAMPLITUDE	S202	D202	780.0	n/a	good	Export channel 202. Source and detector labels are placeholders only.	n/a
+S202_D202 780	NIRSCWAMPLITUDE	S202	D202	780.0	n/a	bad	Export channel 202. Source and detector labels are placeholders only.	No usable light: below 0.1% of the typical light for 52.2% of the recording, no heartbeat seen
 S202_D202 850	NIRSCWAMPLITUDE	S202	D202	850.0	n/a	good	Export channel 202. Source and detector labels are placeholders only.	n/a
 S203_D203 780	NIRSCWAMPLITUDE	S203	D203	780.0	n/a	good	Export channel 203. Source and detector labels are placeholders only.	n/a
 S203_D203 850	NIRSCWAMPLITUDE	S203	D203	850.0	n/a	good	Export channel 203. Source and detector labels are placeholders only.	n/a

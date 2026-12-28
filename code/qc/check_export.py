@@ -13,13 +13,15 @@ def table(path):
 
 
 def dark_without_heartbeat(samples, rate):
-    """Series below 1% of the run's typical light for half of the time, without a peak at the pulse frequency."""
+    """Dark series without a peak at the pulse frequency: below 1% of the run's typical light for half of the time
+    where the heartbeat test works, below 0.1% elsewhere."""
     width = round(rate)
     level = np.median(samples, axis=0)
     typical = np.median(level)
     windows = samples[:len(samples) // width * width].reshape(-1, width, samples.shape[1])
     mean = windows.mean(axis=1)
     dark = (mean < 0.01 * typical).mean(axis=0) >= 0.5
+    black = (mean < 0.001 * typical).mean(axis=0) >= 0.5
     ceiling = ((windows.std(axis=1) < 1e-4 * np.abs(mean)) & (mean > typical)).mean(axis=0)
     constant = (np.ptp(windows, axis=1) == 0).mean(axis=0)
     size = round(25.17 * rate)
@@ -35,7 +37,7 @@ def dark_without_heartbeat(samples, rate):
     peak = peaks[np.median(peaks, axis=1).argmax()]
     normal = (level > 0.05 * typical) & (ceiling < 0.1) & (constant < 0.5)
     if (peak[normal] > 2).mean() < 0.8:
-        return np.zeros(len(level), dtype=bool)
+        return black & (peak <= 2)
     return dark & (peak <= 2)
 
 

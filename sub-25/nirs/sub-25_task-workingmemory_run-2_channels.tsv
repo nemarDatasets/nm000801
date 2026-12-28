@@ -240,7 +240,7 @@ S119_D119 850	NIRSCWAMPLITUDE	S119	D119	850.0	n/a	good	Export channel 119. Sourc
 S120_D120 780	NIRSCWAMPLITUDE	S120	D120	780.0	n/a	good	Export channel 120. Source and detector labels are placeholders only.	n/a
 S120_D120 850	NIRSCWAMPLITUDE	S120	D120	850.0	n/a	good	Export channel 120. Source and detector labels are placeholders only.	n/a
 S121_D121 780	NIRSCWAMPLITUDE	S121	D121	780.0	n/a	good	Export channel 121. Source and detector labels are placeholders only.	n/a
-S121_D121 850	NIRSCWAMPLITUDE	S121	D121	850.0	n/a	good	Export channel 121. Source and detector labels are placeholders only.	n/a
+S121_D121 850	NIRSCWAMPLITUDE	S121	D121	850.0	n/a	bad	Export channel 121. Source and detector labels are placeholders only.	No usable light: below 0.1% of the typical light for 51.0% of the recording, no heartbeat seen
 S122_D122 780	NIRSCWAMPLITUDE	S122	D122	780.0	n/a	good	Export channel 122. Source and detector labels are placeholders only.	n/a
 S122_D122 850	NIRSCWAMPLITUDE	S122	D122	850.0	n/a	good	Export channel 122. Source and detector labels are placeholders only.	n/a
 S123_D123 780	NIRSCWAMPLITUDE	S123	D123	780.0	n/a	good	Export channel 123. Source and detector labels are placeholders only.	n/a

@@ -75,7 +75,7 @@ S37_D37 780	NIRSCWAMPLITUDE	S37	D37	780.0	n/a	good	Export channel 37. Source and
 S37_D37 850	NIRSCWAMPLITUDE	S37	D37	850.0	n/a	good	Export channel 37. Source and detector labels are placeholders only.	n/a
 S38_D38 780	NIRSCWAMPLITUDE	S38	D38	780.0	n/a	good	Export channel 38. Source and detector labels are placeholders only.	n/a
 S38_D38 850	NIRSCWAMPLITUDE	S38	D38	850.0	n/a	good	Export channel 38. Source and detector labels are placeholders only.	n/a
-S39_D39 780	NIRSCWAMPLITUDE	S39	D39	780.0	n/a	good	Export channel 39. Source and detector labels are placeholders only.	n/a
+S39_D39 780	NIRSCWAMPLITUDE	S39	D39	780.0	n/a	bad	Export channel 39. Source and detector labels are placeholders only.	No usable light: below 0.1% of the typical light for 67.4% of the recording, no heartbeat seen
 S39_D39 850	NIRSCWAMPLITUDE	S39	D39	850.0	n/a	good	Export channel 39. Source and detector labels are placeholders only.	n/a
 S40_D40 780	NIRSCWAMPLITUDE	S40	D40	780.0	n/a	bad	Export channel 40. Source and detector labels are placeholders only.	No usable light: zero or negative in 58.2% of the samples
 S40_D40 850	NIRSCWAMPLITUDE	S40	D40	850.0	n/a	bad	Export channel 40. Source and detector labels are placeholders only.	No usable light: zero or negative in 62.6% of the samples
