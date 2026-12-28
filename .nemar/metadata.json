@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory",
-  "description": "Raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings acquired during a delayed match-to-sample working memory task, converted to BIDS-NIRS from a public Mendeley Data release. The dataset contains 78 SNIRF recordings from 27 participants collected with a forehead-mounted continuous-wave headset (24 sources, 32 detectors, 780 and 850 nm). It supports investigation of the temporal dynamics of activity across prefrontal subregions during working memory.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT headset over the forehead at about 8.14 Hz, with 204 exported channels at two wavelengths (780 and 850 nm) per recording. Participants performed a delayed match-to-sample working memory task, and event markers were converted to BIDS events. Intensity samples were retained without resampling or filtering, and channel quality flags were derived from flat-window and saturation checks.",
+  "description": "This dataset provides raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings acquired during a delayed match-to-sample working memory task, converted to BIDS-NIRS from a public Mendeley Data release. It contains 78 SNIRF recordings from 27 participants, acquired with an OBELAB NIRSIT headset with 24 sources and 32 detectors over the forehead. Channel-level quality flags and event markers are included. The export channel indices are placeholders and do not encode physical optode geometry.",
+  "methods_description": "Continuous-wave fNIRS was recorded over the forehead with an OBELAB NIRSIT headset (24 sources, 32 detectors, 780 and 850 nm, about 8.14 Hz) during a delayed match-to-sample working memory task. Each export contains 204 numbered channels. The conversion retained intensity samples without resampling or filtering. Channel quality flags mark windows of flat signal, possible saturation, and identical signals at both wavelengths.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,18 +17,18 @@
       "term": "working memory"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
       "term": "delayed match-to-sample"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "BIDS-NIRS"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -74,7 +74,7 @@
     "nirs"
   ],
   "sizes": [
-    "2.52 GB (157 files)"
+    "1.26 GB (79 files)"
   ],
   "formats": [
     ".html",
@@ -87,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "73b22251187818e1fd2e7ffb84eaeee1b4e5275cf0309e44444cf1c47725c1b9"
+  "source_hash": "d3116e8252f0074060ca7f505794148666eadfdba04a6d6b82b62f4085a3a7f9"
 }
