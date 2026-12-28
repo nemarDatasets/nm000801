@@ -38,7 +38,9 @@ def check_run(path):
         low, high = np.nanmin(samples, axis=0), np.nanmax(samples, axis=0)
         extreme = (high > low) & (((samples == high).mean(axis=0) >= 0.5) |
                                   ((samples == low).mean(axis=0) >= 0.5))
-        for row, flagged in zip(channels, flat | extreme):
+        # Columns alternate 780 and 850 nm; flag both when at least 99% of their samples are identical.
+        same = np.repeat((samples[:, 0::2] == samples[:, 1::2]).mean(axis=0) >= 0.99, 2)
+        for row, flagged in zip(channels, flat | extreme | same):
             if row["status"] != ("bad" if flagged else "good"):
                 raise ValueError(f"Unexpected channel status in {path.name}")
             if flagged and row.get("status_description", "") in ("", "n/a"):

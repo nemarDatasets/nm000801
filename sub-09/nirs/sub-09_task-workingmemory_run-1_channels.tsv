@@ -87,8 +87,8 @@ S43_D43 780	NIRSCWAMPLITUDE	S43	D43	780.0	n/a	good	Export channel 43. Source and
 S43_D43 850	NIRSCWAMPLITUDE	S43	D43	850.0	n/a	good	Export channel 43. Source and detector labels are placeholders only.	n/a
 S44_D44 780	NIRSCWAMPLITUDE	S44	D44	780.0	n/a	good	Export channel 44. Source and detector labels are placeholders only.	n/a
 S44_D44 850	NIRSCWAMPLITUDE	S44	D44	850.0	n/a	good	Export channel 44. Source and detector labels are placeholders only.	n/a
-S45_D45 780	NIRSCWAMPLITUDE	S45	D45	780.0	n/a	good	Export channel 45. Source and detector labels are placeholders only.	n/a
-S45_D45 850	NIRSCWAMPLITUDE	S45	D45	850.0	n/a	good	Export channel 45. Source and detector labels are placeholders only.	n/a
+S45_D45 780	NIRSCWAMPLITUDE	S45	D45	780.0	n/a	bad	Export channel 45. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (100% of samples identical)
+S45_D45 850	NIRSCWAMPLITUDE	S45	D45	850.0	n/a	bad	Export channel 45. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (100% of samples identical)
 S46_D46 780	NIRSCWAMPLITUDE	S46	D46	780.0	n/a	good	Export channel 46. Source and detector labels are placeholders only.	n/a
 S46_D46 850	NIRSCWAMPLITUDE	S46	D46	850.0	n/a	good	Export channel 46. Source and detector labels are placeholders only.	n/a
 S47_D47 780	NIRSCWAMPLITUDE	S47	D47	780.0	n/a	good	Export channel 47. Source and detector labels are placeholders only.	n/a
@@ -203,14 +203,14 @@ S101_D101 780	NIRSCWAMPLITUDE	S101	D101	780.0	n/a	good	Export channel 101. Sourc
 S101_D101 850	NIRSCWAMPLITUDE	S101	D101	850.0	n/a	good	Export channel 101. Source and detector labels are placeholders only.	n/a
 S102_D102 780	NIRSCWAMPLITUDE	S102	D102	780.0	n/a	good	Export channel 102. Source and detector labels are placeholders only.	n/a
 S102_D102 850	NIRSCWAMPLITUDE	S102	D102	850.0	n/a	good	Export channel 102. Source and detector labels are placeholders only.	n/a
-S103_D103 780	NIRSCWAMPLITUDE	S103	D103	780.0	n/a	good	Export channel 103. Source and detector labels are placeholders only.	n/a
-S103_D103 850	NIRSCWAMPLITUDE	S103	D103	850.0	n/a	good	Export channel 103. Source and detector labels are placeholders only.	n/a
+S103_D103 780	NIRSCWAMPLITUDE	S103	D103	780.0	n/a	bad	Export channel 103. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (100% of samples identical)
+S103_D103 850	NIRSCWAMPLITUDE	S103	D103	850.0	n/a	bad	Export channel 103. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (100% of samples identical)
 S104_D104 780	NIRSCWAMPLITUDE	S104	D104	780.0	n/a	good	Export channel 104. Source and detector labels are placeholders only.	n/a
 S104_D104 850	NIRSCWAMPLITUDE	S104	D104	850.0	n/a	good	Export channel 104. Source and detector labels are placeholders only.	n/a
 S105_D105 780	NIRSCWAMPLITUDE	S105	D105	780.0	n/a	good	Export channel 105. Source and detector labels are placeholders only.	n/a
 S105_D105 850	NIRSCWAMPLITUDE	S105	D105	850.0	n/a	good	Export channel 105. Source and detector labels are placeholders only.	n/a
-S106_D106 780	NIRSCWAMPLITUDE	S106	D106	780.0	n/a	good	Export channel 106. Source and detector labels are placeholders only.	n/a
-S106_D106 850	NIRSCWAMPLITUDE	S106	D106	850.0	n/a	good	Export channel 106. Source and detector labels are placeholders only.	n/a
+S106_D106 780	NIRSCWAMPLITUDE	S106	D106	780.0	n/a	bad	Export channel 106. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (100% of samples identical)
+S106_D106 850	NIRSCWAMPLITUDE	S106	D106	850.0	n/a	bad	Export channel 106. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (100% of samples identical)
 S107_D107 780	NIRSCWAMPLITUDE	S107	D107	780.0	n/a	good	Export channel 107. Source and detector labels are placeholders only.	n/a
 S107_D107 850	NIRSCWAMPLITUDE	S107	D107	850.0	n/a	good	Export channel 107. Source and detector labels are placeholders only.	n/a
 S108_D108 780	NIRSCWAMPLITUDE	S108	D108	780.0	n/a	good	Export channel 108. Source and detector labels are placeholders only.	n/a

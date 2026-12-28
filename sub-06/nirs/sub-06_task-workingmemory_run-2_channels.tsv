@@ -201,8 +201,8 @@ S100_D100 780	NIRSCWAMPLITUDE	S100	D100	780.0	n/a	good	Export channel 100. Sourc
 S100_D100 850	NIRSCWAMPLITUDE	S100	D100	850.0	n/a	good	Export channel 100. Source and detector labels are placeholders only.	n/a
 S101_D101 780	NIRSCWAMPLITUDE	S101	D101	780.0	n/a	good	Export channel 101. Source and detector labels are placeholders only.	n/a
 S101_D101 850	NIRSCWAMPLITUDE	S101	D101	850.0	n/a	good	Export channel 101. Source and detector labels are placeholders only.	n/a
-S102_D102 780	NIRSCWAMPLITUDE	S102	D102	780.0	n/a	good	Export channel 102. Source and detector labels are placeholders only.	n/a
-S102_D102 850	NIRSCWAMPLITUDE	S102	D102	850.0	n/a	good	Export channel 102. Source and detector labels are placeholders only.	n/a
+S102_D102 780	NIRSCWAMPLITUDE	S102	D102	780.0	n/a	bad	Export channel 102. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (99.83% of samples identical)
+S102_D102 850	NIRSCWAMPLITUDE	S102	D102	850.0	n/a	bad	Export channel 102. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (99.83% of samples identical)
 S103_D103 780	NIRSCWAMPLITUDE	S103	D103	780.0	n/a	good	Export channel 103. Source and detector labels are placeholders only.	n/a
 S103_D103 850	NIRSCWAMPLITUDE	S103	D103	850.0	n/a	good	Export channel 103. Source and detector labels are placeholders only.	n/a
 S104_D104 780	NIRSCWAMPLITUDE	S104	D104	780.0	n/a	good	Export channel 104. Source and detector labels are placeholders only.	n/a
@@ -391,8 +391,8 @@ S195_D195 780	NIRSCWAMPLITUDE	S195	D195	780.0	n/a	good	Export channel 195. Sourc
 S195_D195 850	NIRSCWAMPLITUDE	S195	D195	850.0	n/a	good	Export channel 195. Source and detector labels are placeholders only.	n/a
 S196_D196 780	NIRSCWAMPLITUDE	S196	D196	780.0	n/a	good	Export channel 196. Source and detector labels are placeholders only.	n/a
 S196_D196 850	NIRSCWAMPLITUDE	S196	D196	850.0	n/a	good	Export channel 196. Source and detector labels are placeholders only.	n/a
-S197_D197 780	NIRSCWAMPLITUDE	S197	D197	780.0	n/a	good	Export channel 197. Source and detector labels are placeholders only.	n/a
-S197_D197 850	NIRSCWAMPLITUDE	S197	D197	850.0	n/a	good	Export channel 197. Source and detector labels are placeholders only.	n/a
+S197_D197 780	NIRSCWAMPLITUDE	S197	D197	780.0	n/a	bad	Export channel 197. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (100% of samples identical)
+S197_D197 850	NIRSCWAMPLITUDE	S197	D197	850.0	n/a	bad	Export channel 197. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (100% of samples identical)
 S198_D198 780	NIRSCWAMPLITUDE	S198	D198	780.0	n/a	good	Export channel 198. Source and detector labels are placeholders only.	n/a
 S198_D198 850	NIRSCWAMPLITUDE	S198	D198	850.0	n/a	good	Export channel 198. Source and detector labels are placeholders only.	n/a
 S199_D199 780	NIRSCWAMPLITUDE	S199	D199	780.0	n/a	good	Export channel 199. Source and detector labels are placeholders only.	n/a

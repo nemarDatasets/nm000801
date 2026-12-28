@@ -42,4 +42,41 @@ The article’s Methods section states “Participants gave written informed con
 
 The original converter flagged only channels containing entirely NaN samples. A subsequent check divided each amplitude time series into consecutive eight-sample windows (about one second at 8.13802 Hz), ignoring any incomplete final window. A window was flat if its maximum and minimum were equal.
 
-In the current `*_channels.tsv` tables, 70 amplitude time series across 22 runs have `status` set to `bad` because more than 20% of their windows were flat. Three additional series in two other runs spend at least half their samples at their observed minimum or maximum, suggesting possible saturation. This brings the total to 73 bad series across 24 runs. Each flagged row gives the reason in `status_description`. The samples remain in the SNIRF files. A `good` label does not guarantee positive intensities or indicate that the authors used the channel in their analysis.
+In the current `*_channels.tsv` tables, 70 amplitude time series across 22 runs have `status` set to `bad` because more than 20% of their windows were flat. Three additional series in two other runs spend at least half their samples at their observed minimum or maximum, suggesting possible saturation. These two checks flag 73 series across 24 runs. A third check, described below, flags 123 more, for a total of 196 bad series across 51 runs. Each flagged row gives the reason in `status_description`. The samples remain in the SNIRF files. A `good` label does not guarantee positive intensities or indicate that the authors used the channel in their analysis.
+
+### Same signal at both wavelengths
+
+In some export channels, the 780 nm and 850 nm series hold the same values. The third check compares the two series of each export channel sample by sample. If at least 99% of the samples are identical, both series are marked `bad`. This applies to 87 of the 15,912 channel pairs (204 in each of 78 runs). In 17 of them, all samples are identical. Of the 174 series in these pairs, 51 were already marked `bad` by the first two checks and keep that reason. The other 123 are in 37 runs, and their `status_description` gives the share of identical samples.
+
+In another 109 pairs in 61 runs, at least 50% but less than 99% of the samples are identical. They keep the status `good` and are listed below. **Check these pairs before computing HbO and HbR**, because the calculation needs independent measurements at two wavelengths. In about 90% of all pairs, fewer than 1% of the samples are identical.
+
+The cause is not known. The original CSV files were not compared again for this check. No samples were changed.
+
+| Participant | Export channels by run |
+| --- | --- |
+| sub-01 | run 1: 1; run 2: 138; run 3: 45, 74, 201 |
+| sub-02 | run 1: 35, 45; run 2: 35, 79; run 3: 52 |
+| sub-03 | run 2: 10 |
+| sub-04 | run 2: 201; run 3: 4, 13 |
+| sub-05 | run 1: 201; run 2: 45; run 3: 45 |
+| sub-06 | run 2: 4, 45; run 3: 193 |
+| sub-08 | run 1: 149, 201; run 3: 45, 201 |
+| sub-09 | run 1: 107; run 2: 103, 107; run 3: 4, 25 |
+| sub-10 | run 1: 4, 45; run 3: 197 |
+| sub-11 | run 2: 74, 163; run 3: 7, 200 |
+| sub-12 | run 2: 13, 87, 104; run 3: 65 |
+| sub-13 | run 1: 90; run 3: 15, 37, 174, 204 |
+| sub-14 | run 1: 35 |
+| sub-15 | run 1: 45; run 2: 37; run 3: 4, 45 |
+| sub-16 | run 2: 35, 45; run 3: 197 |
+| sub-17 | run 1: 4, 24, 63, 200; run 2: 4 |
+| sub-18 | run 1: 45, 194; run 2: 1, 4, 44, 45; run 3: 63 |
+| sub-19 | run 1: 197; run 3: 45, 197 |
+| sub-20 | run 2: 4, 45, 48; run 3: 23, 45, 49, 197 |
+| sub-21 | run 1: 197, 201; run 2: 197; run 3: 45 |
+| sub-22 | run 1: 10, 63, 114, 197; run 3: 197 |
+| sub-23 | run 1: 159, 184, 197; run 3: 52, 197 |
+| sub-24 | run 1: 44, 48; run 2: 48, 63; run 3: 112 |
+| sub-25 | run 1: 1; run 2: 45, 197; run 3: 79, 199 |
+| sub-26 | run 1: 52, 53; run 2: 45; run 3: 80, 201 |
+| sub-27 | run 1: 4, 45; run 2: 13, 45; run 3: 13 |

@@ -1,6 +1,6 @@
 name	type	source	detector	wavelength_nominal	units	status	description	status_description
-S1_D1 780	NIRSCWAMPLITUDE	S1	D1	780.0	n/a	good	Export channel 1. Source and detector labels are placeholders only.	n/a
-S1_D1 850	NIRSCWAMPLITUDE	S1	D1	850.0	n/a	good	Export channel 1. Source and detector labels are placeholders only.	n/a
+S1_D1 780	NIRSCWAMPLITUDE	S1	D1	780.0	n/a	bad	Export channel 1. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (99.95% of samples identical)
+S1_D1 850	NIRSCWAMPLITUDE	S1	D1	850.0	n/a	bad	Export channel 1. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (99.95% of samples identical)
 S2_D2 780	NIRSCWAMPLITUDE	S2	D2	780.0	n/a	good	Export channel 2. Source and detector labels are placeholders only.	n/a
 S2_D2 850	NIRSCWAMPLITUDE	S2	D2	850.0	n/a	good	Export channel 2. Source and detector labels are placeholders only.	n/a
 S3_D3 780	NIRSCWAMPLITUDE	S3	D3	780.0	n/a	good	Export channel 3. Source and detector labels are placeholders only.	n/a
@@ -301,8 +301,8 @@ S150_D150 780	NIRSCWAMPLITUDE	S150	D150	780.0	n/a	good	Export channel 150. Sourc
 S150_D150 850	NIRSCWAMPLITUDE	S150	D150	850.0	n/a	good	Export channel 150. Source and detector labels are placeholders only.	n/a
 S151_D151 780	NIRSCWAMPLITUDE	S151	D151	780.0	n/a	good	Export channel 151. Source and detector labels are placeholders only.	n/a
 S151_D151 850	NIRSCWAMPLITUDE	S151	D151	850.0	n/a	good	Export channel 151. Source and detector labels are placeholders only.	n/a
-S152_D152 780	NIRSCWAMPLITUDE	S152	D152	780.0	n/a	good	Export channel 152. Source and detector labels are placeholders only.	n/a
-S152_D152 850	NIRSCWAMPLITUDE	S152	D152	850.0	n/a	good	Export channel 152. Source and detector labels are placeholders only.	n/a
+S152_D152 780	NIRSCWAMPLITUDE	S152	D152	780.0	n/a	bad	Export channel 152. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (99.00% of samples identical)
+S152_D152 850	NIRSCWAMPLITUDE	S152	D152	850.0	n/a	bad	Export channel 152. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (99.00% of samples identical)
 S153_D153 780	NIRSCWAMPLITUDE	S153	D153	780.0	n/a	good	Export channel 153. Source and detector labels are placeholders only.	n/a
 S153_D153 850	NIRSCWAMPLITUDE	S153	D153	850.0	n/a	good	Export channel 153. Source and detector labels are placeholders only.	n/a
 S154_D154 780	NIRSCWAMPLITUDE	S154	D154	780.0	n/a	good	Export channel 154. Source and detector labels are placeholders only.	n/a

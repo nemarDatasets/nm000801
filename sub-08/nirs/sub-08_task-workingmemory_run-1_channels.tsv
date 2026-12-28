@@ -23,8 +23,8 @@ S11_D11 780	NIRSCWAMPLITUDE	S11	D11	780.0	n/a	good	Export channel 11. Source and
 S11_D11 850	NIRSCWAMPLITUDE	S11	D11	850.0	n/a	good	Export channel 11. Source and detector labels are placeholders only.	n/a
 S12_D12 780	NIRSCWAMPLITUDE	S12	D12	780.0	n/a	good	Export channel 12. Source and detector labels are placeholders only.	n/a
 S12_D12 850	NIRSCWAMPLITUDE	S12	D12	850.0	n/a	good	Export channel 12. Source and detector labels are placeholders only.	n/a
-S13_D13 780	NIRSCWAMPLITUDE	S13	D13	780.0	n/a	good	Export channel 13. Source and detector labels are placeholders only.	n/a
-S13_D13 850	NIRSCWAMPLITUDE	S13	D13	850.0	n/a	good	Export channel 13. Source and detector labels are placeholders only.	n/a
+S13_D13 780	NIRSCWAMPLITUDE	S13	D13	780.0	n/a	bad	Export channel 13. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (99.96% of samples identical)
+S13_D13 850	NIRSCWAMPLITUDE	S13	D13	850.0	n/a	bad	Export channel 13. Source and detector labels are placeholders only.	Same signal at 780 and 850 nm (99.96% of samples identical)
 S14_D14 780	NIRSCWAMPLITUDE	S14	D14	780.0	n/a	good	Export channel 14. Source and detector labels are placeholders only.	n/a
 S14_D14 850	NIRSCWAMPLITUDE	S14	D14	850.0	n/a	good	Export channel 14. Source and detector labels are placeholders only.	n/a
 S15_D15 780	NIRSCWAMPLITUDE	S15	D15	780.0	n/a	good	Export channel 15. Source and detector labels are placeholders only.	n/a
