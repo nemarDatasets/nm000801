@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000801-blue)](https://doi.org/10.82901/nemar.nm000801)
+
 # Temporal dynamics of fNIRS-based neural activity across prefrontal subregions during working memory
 
 This BIDS-NIRS conversion contains raw prefrontal fNIRS intensities during a delayed match-to-sample working memory task. The 78 SNIRF recordings cover all 27 raw participants. The published neural analysis included 24. The headset had 24 physical sources and 32 detectors. The 204 numbered pairs in each export preserve column order and cannot locate those optodes.
